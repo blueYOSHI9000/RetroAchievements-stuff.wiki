@@ -5,19 +5,16 @@
     <td>6/10</td>
 </tr><tr>
     <td>Approximate time to master</td>
-    <td>?? hours</td>
+    <td>10 hours</td>
 </tr><tr>
     <td>Minimum numbers of playthroughs needed</td>
-    <td>1?</td>
+    <td>1</td>
 </tr><tr>
     <td>Number of missable achievements</td>
-    <td>all non-progression cheevos, technically</td>
-</tr><tr>
-    <td>Does difficulty affect achievements?</td>
-    <td>N/A</td>
+    <td>all non-progression cheevos, technically - otherwise 18</td>
 </tr><tr>
     <td>Hardest achievement of the set</td>
-    <td>??</td>
+    <td><a href="https://retroachievements.org/achievement/504573"><img height="25px" align="left" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Badges/01-Ch%20-%20Dry%20Bones%20No%20Miss%20v5.png?raw=true">Wicked Aim</a> (25)</td>
 </tr></table>
 
 ## Table of Contents
