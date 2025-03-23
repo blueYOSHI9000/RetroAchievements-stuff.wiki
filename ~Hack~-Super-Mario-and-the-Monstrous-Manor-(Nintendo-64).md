@@ -5,7 +5,7 @@
     <td>6/10</td>
 </tr><tr>
     <td>Approximate time to master</td>
-    <td>10 hours</td>
+    <td>12 hours</td>
 </tr><tr>
     <td>Minimum numbers of playthroughs needed</td>
     <td>1</td>
