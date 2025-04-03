@@ -41,35 +41,470 @@ The set has some achievements and even more points. If you're reading this text 
 Note: Achievements that are only missable by going past a point-of-no-return are **not** marked as missable!  
 The achievements are designed around this, no achievement will require you to do something across a point of no return, so as long as you have a savefile before a point of no return you can go back and get everything.
 
+# Miscellaneous Achievements
+
+## Challenges
+Accessed on the title-screen and unlocked by completing the story, there are five different Speedrun Challenges. All have a target time of 2 minutes.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576765.png">
+
+<big><pre>
+[Speedy Routine (10)](https://retroachievements.org/achievement/504614)
+_Clear Challenge #1 in under 2:00, access it on the title-screen._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576766.png">
+
+<big><pre>
+[Fast Relaxation (10)](https://retroachievements.org/achievement/504615)
+_Clear Challenge #2 in under 2:00, access it on the title-screen._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576767.png">
+
+<big><pre>
+[Quick Playfulness (10)](https://retroachievements.org/achievement/504616)
+_Clear Challenge #3 in under 2:00, access it on the title-screen._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576768.png">
+
+<big><pre>
+[Short Entertainment (10)](https://retroachievements.org/achievement/504617)
+_Clear Challenge #4 in under 2:00, access it on the title-screen._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576769.png">
+
+<big><pre>
+[Swift Mind (10)](https://retroachievements.org/achievement/504618)
+_Clear Challenge #5 in under 2:00, access it on the title-screen._
+</pre></big>
+These achievements don't require a blank savefile, they'll still trigger even if you have previous high-scores.  
+Good luck!
+
+## Universal Achievements
+These can be gotten at any point in the game, as long as you still have opportunities for them that is.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576572.png">
+
+<big><pre>
+[Cobalt Cheque (1)](https://retroachievements.org/achievement/505361)
+_Hit a blue coin switch and collect all of its blue coins to earn a 25 coin bonus._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576572.png">
+
+<big><pre>
+[Golden Surprise (1)](https://retroachievements.org/achievement/504596)
+_Catch your first golden goomba. How many others can you find?_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577015.png">
+
+<big><pre>
+[Boo Bonus (1)](https://retroachievements.org/achievement/504613)
+_Clear a room with the maximum multiplier while having collected at least 1 coin._
+</pre></big>
+"Boo Bonus" can also be gotten in a boss fight as those already have a 100 coin reward.
+
 # Monstrous Manor Achievements
 
-## Floor 1
+## Area 1 (Floor 1)
 **List of Rooms**
 - Outside
 - Mudroom
 - Entrance Hall
-- Foyer
+- Parlor
 - Garage
-- Hallway
 - Dining Room
 - Kitchen
-- Hallway #2
 - [optional] Living Room
 - Study
 - Library
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446461.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576573.png">
 
 <big><pre>
-[He Knows About Timed Hits! (3)](https://retroachievements.org/achievement/446746)
-_Defeat Crump in only 2 attacks._
+[Selective Scholar (10)](https://retroachievements.org/achievement/504601)
+_Reach the end of the Study on floor 1 while only stepping on books with the same color. Color will be chosen on the first book you land on, head to the starting platform to reset._
 </pre></big>
+Add text here. Useful text.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576574.png">
+
+<big><pre>
+[Wicked Aim (25)](https://retroachievements.org/achievement/504573)
+_Defeat Dry Bones in the Library without missing a single throw._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576575.png">
+
+<big><pre>
+[Wicked Smart (10)](https://retroachievements.org/achievement/504566)
+_Defeat the wicked Dry Bones in the Library to gain access to floor 2._
+</pre></big>
+Be smart, be good.
+
+## Area 2 (Floor 2, Outside)
+**List of rooms**
+- Lounge
+- Bar
+- Balcony
+
+- Bathroom
+- Den
+- Mirror Room
+- Garden
+- Underground
+
+- Bedroom
+- [optional] Wardrobe
+- Servant's Quarters
+- Office
+- Master Bedroom
+- Play Room
+
+After the Balcony there are two paths: Going to the Bathroom or the Bedroom. Both paths have to be done by the end but for now you can choose which one you'll do first.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576861.png">
+
+<big><pre>
+[Plumber Without Plumbing (5)](https://retroachievements.org/achievement/509479)
+_Defeat all above-ground enemies in the Bathroom on floor 2 without falling down._
+</pre></big>
+Watch out! The floor in front of the entrance will cave in and you'll fall down! Carefully approach it, if you end up on that patch you can jump away and save yourself.
+
+Defeat the three goombas in the starting area, if one falls down the hole then you can ignore that one and just defeat the others, the achievement takes that into account. Afterwards head to the shower area and walljump or triple-jump towards the back left of it to reach the higher-up platforms to defeat the starfishes.  
+Finally, head towards the entrance and look up, you'll see the toilet; the final starfish is up there. To reach it, triple-jump and walljump to barely reach the platform. It requires a precise triple-jump so if you fail it, pay attention to where you start the third jump and try to be a bit closer or further away from the wall. Once on the toilet, long jump towards the platform to reach it, just don't long jump to the one with a silver coin on it!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576577.png">
+
+<big><pre>
+[Deceivingly Cute (5)](https://retroachievements.org/achievement/504567)
+_Defeat the cute guardian Poochy and collect a piece of the green key._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576576.png">
+
+<big><pre>
+[Deceivingly Useless (5)](https://retroachievements.org/achievement/504574)
+_Defeat Poochy without pressing A and without letting him catch you._
+</pre></big>
+eh
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576804.png">
+
+<big><pre>
+[Plant Caretaker (2)](https://retroachievements.org/achievement/504590)
+_Find and get rid of the boo in the Conservatory near the garden._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576578.png">
+
+<big><pre>
+[Careful Cultivator (25)](https://retroachievements.org/achievement/504603)
+_Defeat all enemies in the Conservatory on floor 1 without dropping the Sunstone once you pick it up._
+</pre></big>
+Be careful, I suppose.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576578.png">
+
+<big><pre>
+[Bouncing Shadow (5)](https://retroachievements.org/achievement/504568)
+_Defeat the bouncing mad Shadow Ball and collect a piece of the green key._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576581.png">
+
+<big><pre>
+[Sprinting in the Shadows (10)](https://retroachievements.org/achievement/504575)
+_Defeat the Shadow Ball in the Master Bedroom on floor 2 in under 1:30 minutes._
+</pre></big>
+Speedy.
+
+## Area 3 (Playset)
+**List of rooms**
+- The City
+- [optional] House
+- The Terrarium
+- The Cave
+- Snowglobe
+- Ice Castle
+- The City (Past the Bridge)
+- [optional] The Gallery
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576582.png">
+
+<big><pre>
+[Straight to the Store (4)](https://retroachievements.org/achievement/504575)
+_In The City, reach the inside of the store cointaining the "Shopping Spree" star without landing on the brown brick blocks behind it._
+</pre></big>
+Do a walljump.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576583.png">
+
+<big><pre>
+[Avoiding the Neighborhood (2)](https://retroachievements.org/achievement/504604)
+_In The City, reach the platform with a swing and a star on it without using the block path that leads to it._
+</pre></big>
+Do a long jump.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576585.png">
+
+<big><pre>
+[Sunny Coin Collection (2)](https://retroachievements.org/achievement/504599)
+_Collect all 60 green coins in The Terrarium of the Playset._
+</pre></big>
+Gotta collect 'em all.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576586.png">
+
+<big><pre>
+[Snowy Coin Collection (2)](https://retroachievements.org/achievement/504600)
+_Collect all 60 green coins in The Terrarium of the Playset._
+</pre></big>
+Wanna see me do it again?
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576594.png">
+
+<big><pre>
+[Scattered Red Coins (25)](https://retroachievements.org/achievement/504587)
+_Complete the first red coin challenge on floor 1._
+</pre></big>
+[LINK TO RED COIN SECTION]
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577012.png">
+
+<big><pre>
+[Sharp Shooter (5)](https://retroachievements.org/achievement/509581)
+_Hit at least 70 enemies in The Gallery in the Playset past the bridge. NOTE: Can only be done once._
+</pre></big>
+Shoot sharp and fast. And a lot of them.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576760.png">
+
+<big><pre>
+[Toy Town Threat (10)](https://retroachievements.org/achievement/504569)
+_Defeat the city-destroying Evil Giant Shyguy and collect a piece of the green key._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576759.png">
+
+<big><pre>
+[Threatening Fall (5)](https://retroachievements.org/achievement/504576)
+_Defeat the Evil Giant Shyguy in the Playset without falling down, touching spikes or dying._
+</pre></big>
+
+## Area 4 (Floor 3)
+**List of rooms**
+- Trophy Room
+- Music Room
+- Game Room
+- Morning Room
+- [optional] Outside
+- [optional] Treehouse
+- Theater
+- Hallway
+- Sauna
+- Attic
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577017.png">
+
+<big><pre>
+[Red Coin Panic (10)](https://retroachievements.org/achievement/504588)
+_Complete the first red coin challenge on floor 2._
+</pre></big>
+Don't worry, way easier to find this time. In fact, you'll probably find it on accident. Do note that the first challenge has to be completed before this one can be done.
+[ENTER LINK]
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576588.png">
+
+<big><pre>
+[Up High (2)](https://retroachievements.org/achievement/504591)
+_Find and get rid of the boo in the Treehouse on floor 3._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576759.png">
+
+<big><pre>
+[Tower Climber (2)](https://retroachievements.org/achievement/504608)
+_Reach the high-up platform with a bronze coin on it in the Treehouse on floor 3 without crossing the gap in the middle. Stand on the entrance platform to reset._
+</pre></big>
+Many walljumps.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576589.png">
+
+<big><pre>
+[Way Too Hot (10)](https://retroachievements.org/achievement/504607)
+_Reach the end of the Sauna on floor 3 within 40 seconds without falling into the lava. Stand on the entrance platform to reset._
+</pre></big>
+Be fast. Real fast. But also a bit careful.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576761.png">
+
+<big><pre>
+[Burning Fury (10)](https://retroachievements.org/achievement/504570)
+_Defeat the furious Big Bully to gain access to the basement._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577016.png">
+
+<big><pre>
+[Burned Buttons (5)](https://retroachievements.org/achievement/504577)
+_Defeat the Big Bully without pressing either A, B or Z and without getting hit._
+</pre></big>
+Don't fail now.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
+
+<big><pre>
+[Red Coins Found (10)](https://retroachievements.org/achievement/504589)
+_Complete the first red coin challenge on floor 3._
+</pre></big>
+Just like the previous one, this one is easy to find, as long as both previous Challenges were completed.
+[ENTER LINKO]
+
+## Area 4 (Basement)
+**List of rooms**
+- The Corridor
+- Laundry Room
+- Gym
+- Wine Cellar
+- Root Cellar
+- [optional] Meat Locker
+- Engine Room
+- ???
+- Elevator
+- The Lab
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576590.png">
+
+<big><pre>
+[Golden Password (1)](https://retroachievements.org/achievement/505362)
+_Enter the correct secret password in the basement to find a golden goomba._
+</pre></big>
+Be careful! Once you get the chance to enter a password, you gotta find the correct one first! There are multiple solutions as it's more of a puzzle than a password (to be precise, each line requires a total of 5, that's all). The password can be found in the Root Cellar.  
+If you missed this, there is a glitch to skip right to the basement, [VIDEO WILL BE PASTED INTO THE GUIDE LATER].
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576762.png">
+
+<big><pre>
+[No Laundry Left Behind (25)](https://retroachievements.org/achievement/504606)
+_Fill all tumble dryers in the basement's Laundry Room without wasting a single piece of laundry. Reset game or exit basement to reset._
+</pre></big>
+Good luck.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576601.png">
+
+<big><pre>
+[Haunted Survival (5)](https://retroachievements.org/achievement/504571)
+_Survive the haunted elevator in the basement. - POINT OF NO RETURN UP AHEAD, even unmarked achievements will be missable if you go ahead. Backup your savefile to be safe._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576600.png">
+
+<big><pre>
+[Harmless Haunting (25)](https://retroachievements.org/achievement/504578)
+_Survive the haunted elevator in the basement without taking damage._
+</pre></big>
+lmao. Have fun.
+
+**POINT OF NO RETURN UP AHEAD**
+This is the time to backtrack all Monstrous Manor collectables achievements. They're all listed below.
+
+# List of all journals in the Monstrous Manor
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576801.png">
+
+<big><pre>
+[Ambitious Imperfection (1)](https://retroachievements.org/achievement/504612)
+_Read all 8 Journal Entries in the Monstrous Mansion in one session._
+</pre></big>
+Read all of it.
+[INSERT LIST HERE]
+
+# Red Coin Challenges
+
+## Red Coin Challenge #1
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576594.png">
+
+<big><pre>
+[Scattered Red Coins (25)](https://retroachievements.org/achievement/504587)
+_Complete the first red coin challenge on floor 1._
+</pre></big>
+Enter the Ice Castle in the Snowglobe. Near the yellow chair towards the end there's a hole in the wall, jump through it to land on narrow pathways at the top. Sneak over to the iron chain to climb up. One you reach the top you'll find yourself back in the kitchen. The door inside the Pantry is now open, go inside to start the first Red Coin Challenge!
+
+[ENTER RED COIN HINTS HERE]
+
+## Red Coin Challenge #2
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577017.png">
+
+<big><pre>
+[Red Coin Panic (10)](https://retroachievements.org/achievement/504588)
+_Complete the first red coin challenge on floor 2._
+</pre></big>
+Can be found in the hallway on floor 3 that leads to the Music Room & Game Room.
+
+[ENTER RED COIN LIST HERE]
+
+## Red Coin Challenge #3
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
+
+<big><pre>
+[Red Coins Found (10)](https://retroachievements.org/achievement/504589)
+_Complete the first red coin challenge on floor 3._
+</pre></big>
+Can be easily accessed on the attic once the boss has been defeated.
+
+[ENTER RED COIN GUIDE HERE]
 
 # Monstrous Manor Collectables
 This section lists all bronze, silver & gold coins, all blue coin switches and all golden goombas.
 There are other "non-special" coins like the ones you get for groundpounding the shelves in the Dining Room (F1), however those aren't needed for the achievements and as such aren't listed here. Good luck finding them though, if you want them.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576597.png">
+
+<big><pre>
+[Coin Casual (2)](https://retroachievements.org/achievement/504592)
+_Collect 750's worth of bronze/silver/gold coins in the Monstrous Manor._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576598.png">
+
+<big><pre>
+[Coin Collector (5)](https://retroachievements.org/achievement/504593)
+_Collect 1500's worth of bronze/silver/gold coins in the Monstrous Manor._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576763.png">
+
+<big><pre>
+[Coin Connoisseur (10)](https://retroachievements.org/achievement/504594)
+_Collect all bronze/silver/gold coins in the Monstrous Manor, worth 2140 coins in total._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576602.png">
+
+<big><pre>
+[Cobalt Colored Coins (5)](https://retroachievements.org/achievement/505371)
+_Hit all 8 blue coin switches in the Monstrous Manor._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576602.png">
+
+<big><pre>
+[Golden Goomba Guru (5)](https://media.retroachievements.org/Badge/576599.png)
+_Find all 8 non-missable Golden Goombas in the Monstrous Manor._
+</pre></big>
+
 ## Area 1 (Floor 1)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576757.png">
+
+<big><pre>
+[Tellow Routine (5)](https://retroachievements.org/achievement/504582)
+_Collect all 5 yellow Star Pieces on floor 1._
+</pre></big>
 
 ### Mudroom
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze.png?raw=true"> Inside a box in a corner of the room, break it to collect it!<br>
@@ -112,6 +547,13 @@ There are other "non-special" coins like the ones you get for groundpounding the
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/10%20-%20F1%20Study%20-%20Blue%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/10%20-%20F1%20Study%20-%20Blue%201.png"></a>
 
 ## Area 2 (Floor 2, Outside)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576579.png">
+
+<big><pre>
+[Red Relaxation (5)](https://retroachievements.org/achievement/504583)
+_Collect all 5 red Star Pieces on Floor 2._
+</pre></big>
 
 ### Lounge
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba.png?raw=true">On one of the tables, ground pound the golden crate and a golden goomba shall appear.<br>
@@ -173,6 +615,13 @@ There are other "non-special" coins like the ones you get for groundpounding the
 
 ## Area 3 (Playset)
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576758_lock.png">
+
+<big><pre>
+[Green Playfulness (10)](https://retroachievements.org/achievement/504584)
+_Collect all 5 green Star Pieces in the Playset._
+</pre></big>
+
 ### The City
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold.png?raw=true">Inside the "Koopa Troopa's Pizza Palooza" building. To enter it, activate the switch to open the back of the buildings (required for the Star Coin "Shopping Spree"). Once inside the "Boots. By Goomba" store, jump into the shelf and walk through the wall to enter the Pizza Palooza building, the gold coin can be found on one of the two tables.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/31%20-%20PL%20The%20City%20-%20Gold%201-1.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/31%20-%20PL%20The%20City%20-%20Gold%201-1.png?raw=true"></a>
@@ -206,7 +655,7 @@ There are other "non-special" coins like the ones you get for groundpounding the
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze.png?raw=true">Ground pound the painting on the floor depicting a bronze coin and a bronze coin will appear nearby.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/36%20-%20PL%20Ice%20Castle%20-%20Bronze%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/36%20-%20PL%20Ice%20Castle%20-%20Bronze%201.png?raw=true"></a>
 
-### The City, Past the Bridge
+### The City (Past the Bridge)
 
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver.png?raw=true">*The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: Look out for the Toy Toads, you never know what they're doing...<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%201.png?raw=true"></a>
@@ -215,6 +664,13 @@ There are other "non-special" coins like the ones you get for groundpounding the
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/37%20-%20PL%20The%20City%20Past%20The%20Bridge%20-%20Silver%202.png?raw=true"></a>
 
 ## Area 4 (Floor 3, Basement)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576593.png">
+
+<big><pre>
+[Orange Entertainment (10)](https://retroachievements.org/achievement/504585)
+_Collect all 5 orange Star Pieces on floor 3 & the basement._
+</pre></big>
 
 ### Trophy Room
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold.png?raw=true">At the start of the room, walljump up to reach a gold coin at the very top. The lowest platform is above the painting around the corner.<br>
@@ -293,7 +749,72 @@ There are other "non-special" coins like the ones you get for groundpounding the
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba.png?raw=true">Inside the golden box on the right.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/64%20-%20F1%20Treasury%20-%20Goomba%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/64%20-%20F1%20Treasury%20-%20Goomba%202.png?raw=true"></a>
 
+<!-- TEMPLATES
+Bronze: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze.png?raw=true">
+Silver: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver.png?raw=true">
+Gold: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold.png?raw=true">
+Blue: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Blue.png?raw=true">
+Goomba: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba.png?raw=true">
+
+Painting: *The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: 
+Blue Coin Switch:  It creates 5 blue coins.
+Missable: **!!MISSABLE!! Not required for any achievements.**
+-->
+
+# Monstrous Mind Achievements
 ## Area 5 (Mind)
+**List of rooms**
+- Art Gallery
+- Outside
+- The Mind Palace
+- The Laboratory
+- Dream Room
+- Observatory
+- The Memory Hole
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576802.png">
+
+<big><pre>
+[Avoid Box Stay Dizzy (5)](https://retroachievements.org/achievement/504610)
+_Defeat all enemies in The Laboratory of the Monstrous Mind without picking up a box._
+</pre></big>
+dizzy. neat.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576603.png">
+
+<big><pre>
+[Golden Mind (1)](https://retroachievements.org/achievement/504598)
+_Find the Golden Goomba in the Observatory of the Monstrous Mind._
+</pre></big>
+Can be found on one of the wooden planks in the Observatory, it is the only wooden plank that stays until the end. NOTE: This can no longer be gotten once the Observatory is left.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577019.png">
+
+<big><pre>
+[Infallible Intellect (10)](https://retroachievements.org/achievement/504611)
+_Starting at The Mind Palace; reach The Laboratory, the Observatory and the carpet ride at the end without falling down._
+</pre></big>
+jump good.
+
+**POINT OF NO RETURN UP AHEAD**
+This is the time to backtrack all Monstrous Manor collectables achievements. They're all listed below.
+
+# Monstrous Mind Collectables
+## Area 5 (Mind)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576605.png">
+
+<big><pre>
+[Coin Conscious (5)](https://retroachievements.org/achievement/504595)
+_Collect all 6 bronze/silver/gold coins and activate the blue coin switch in the Monstrous Mind._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576604.png">
+
+<big><pre>
+[Purple Mind (5)](https://retroachievements.org/achievement/504586)
+_Collect all 5 purple Star Pieces in the Monstrous Mind._
+</pre></big>
 
 ### Art Gallery
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze.png?raw=true">In the middle of the room, requires the room to be cleared and the red goop to be gone.<br>
@@ -326,14 +847,136 @@ There are other "non-special" coins like the ones you get for groundpounding the
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver.png?raw=true">On the ceiling fan in the memory of the Morning Room.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/75%20-%20MI%20The%20Memory%20Hole%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/75%20-%20MI%20The%20Memory%20Hole%20-%20Silver%201.png?raw=true"></a>
 
-<!-- TEMPLATES
-Bronze: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze.png?raw=true">
-Silver: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver.png?raw=true">
-Gold: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Gold.png?raw=true">
-Blue: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Blue.png?raw=true">
-Goomba: <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba.png?raw=true">
+# Finale
 
-Painting: *The painting with a red border on the wall points at a spot, ground pound it and a silver coin will appear.* Hint: 
-Blue Coin Switch:  It creates 5 blue coins.
-Missable: **!!MISSABLE!! Not required for any achievements.**
--->
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576764.png">
+
+<big><pre>
+[Controlling the Game (25)](https://retroachievements.org/achievement/504572)
+_Defeat the final boss to save the mansion._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576606.png">
+
+<big><pre>
+[Controlled Cage Usage (10)](https://retroachievements.org/achievement/504579)
+_Defeat the final boss while using no more than 4 cages._
+</pre></big>
+Careful now!
+
+# Mario's Manor
+Once you beat the game Professor T. builds a new manor with all the money Mario has collected throughout the adventure. You will also be ranked based on the very same merit. More interesting than that though, depending on which rank you get you'll get more or less features in the manor you receive. Want a Sound Test? Better reach rank C then because you won't get it below that!
+
+## Rank Requirements
+- Rank F (less than 5'000 coins)
+- Rank E (5'000 coins or more)
+- Rank D (7'500 coins or more)
+- Rank C (10'000 coins or more)
+- Rank B (12'000 coins or more)
+- Rank A (13'500 coins or more)
+- Rank S (15'000 coins or more)
+- Rank S+ (17'500 coins or more)
+
+## Rank Rewards & Achievements
+Every manor, no matter the rank, has a big coin & rank display, a star display and all the collected cages on the floor. All Ranks will naturally have what the previous also had.
+
+### Rank F (less than 5'000 coins)
+An absolute miserable building. Hell, the professor doesn't even call it a manor (because it isn't), just calls it your home but whether it is is up to you to decide, I suppose.  
+Doesn't even have a hallway or any room other than the main one. And if that wasn't enough, the professor *also* berates you for not having more coins. Well to be fair, why *didn't* you get more coins?
+
+### Rank E (5'000 coins or more)
+The professor doesn't berate you this time, woohoo! But he still doesn't call it a manor (it still really isn't).  
+Two small hallways that do not connect to eachother have been added! On one side is a kitchen without a puzzle, without a Gold Mario statue but with some cobwebs, neat. The other side has a Living Room with a diary in it but no minigame and no well-worn "How to be a good person" book. But you don't need that book anyway, right? ...right?
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577020.png">
+
+<big><pre>
+[Poor Reader (1)](https://retroachievements.org/achievement/505363)
+_Reach at least rank E (5000 coins or more) and write something down in Mario's Journal in the Living Room._
+</pre></big>
+Read the diary in the Living Room and write something down. Wanna know what Mario wrote down? Who knows, probably thinking about what Luigi's up to, as usual.
+
+### Rank D (7'500 coins or more)
+The professor is proud, you've done it! He could've done more with more coins but it is officially a manor now! The Hallway now goes all the way around (no staircases just yet though) and both rooms from before have been expanded! The kitchen now includes a puzzle and the Living Room has a new minigame! The well-worn "How to be a good person" book is also finally here, not that you needed that though. Seriously, you didn't collect more coins just for that, right?
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577021.png">
+
+<big><pre>
+[Broke Puzzle (2)](https://retroachievements.org/achievement/505364)
+_Reach at least rank D (7'500 coins or more) and clear the kitchen puzzle in Mario's Manor._
+</pre></big>
+Not too hard, just push all 3 cubes to the end and the fridge will open! What's inside the fridge you ask? Finish the puzzle and you'll see! Or the camera clipped through and you already saw it, ah well.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577022.png">
+
+<big><pre>
+[Broke TV (5)](https://retroachievements.org/achievement/505365)
+_Reach at least rank D (7'500 coins or more) and get at least 10 points in the TV-Peepa minigame found in the Living Room._
+</pre></big>
+This ones tricky! Either do a screenshot or, and this is more fun, write down the numbers in order on a notepad. Pay attention to at least two numbers at the end and, ideally, write those down too so you can figure out where each number is. Once you got that it's just patience and not screwing up, just like everything else in live.
+
+### Rank C (10'000 coins or more)
+A full Lounge got built! It includes a full Sound Test and a giant Gold Mario statue, have fun climbing it!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577023.png">
+
+<big><pre>
+[Fine Statue (1)](https://retroachievements.org/achievement/505366)
+_Reach at least rank C (10'000 coins or more) and stand atop the big statue in the Living Room._
+</pre></big>
+Climb the statue all the way to the top. On the swings it's best to hold back a little to not overshoot it. Once on the final set of books, double jumps with a kick are the safest by far.  
+If you reached Rank A as well, try going to the basement and hitting the switch. Maybe it'll make it easier, or maybe it's more difficult for you but it's worth a shot!
+
+### Rank B (12'000 coins or more)
+A new minigame can be found in the newly added Entertainment Room.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577024.png">
+
+<big><pre>
+[Comfortable Shooting (5)](https://retroachievements.org/achievement/505367)
+_Reach at least rank B (12'000 coins or more) and get at least 250 points in the Shooting Gallery minigame found in the Entertainment Room._
+</pre></big>
+Once again, the aim isn't too accurate but you'll get used to it after a couple tries. Just watch out as this time points will be removed for each hit taken! So don't ignore any Snifits when you see them!
+
+### Rank A (13'500 coins or more)
+A brand new basement with another new minigame and wait, is that a gravity switch over there?!
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577025.png">
+
+<big><pre>
+[Successful Chase (5)](https://retroachievements.org/achievement/505368)
+_Reach at least rank A (13'500 coins or more) and get at least 30 points in the Chase minigame found in the Basement._
+</pre></big>
+Make careful jumps while running away as any ledge-grab can be your last.
+
+### Rank S (15'000 coins or more)
+The professor is proud and pulled all the stops this time! And with it you finally get a place to sleep with the upstairs bedroom, it's got a light switch and even a closet to hide in when Bowser's here! Wait, you're not Toad, you don't need to do that...
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577026.png">
+
+<big><pre>
+[Loaded Closet (5)](https://retroachievements.org/achievement/505369)
+_Reach at least Rank S (15'000 coins or more) and change your costume in the bedroom._
+</pre></big>
+Use the door in the upstairs bedroom to change your costume. Wonder what kinda closet that is to get you *that*.
+
+### Rank S+ (17'500 coins or more)
+The final rank! Unfortunately there's nothing different here aside from it just *feeling* better. Maybe the professor's smile is a bit bigger than before, or maybe I just imagined that.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577027.png">
+
+<big><pre>
+[Loaded Closet (10)](https://retroachievements.org/achievement/505370)
+_Get all 5 golden stars on your savefile by reaching rank S+ (17'500 coins or more), catching all boos, collecting all Star Pieces and clearing all 3 Red Coin Challenges._
+</pre></big>
+Get all 5 golden stars on you savefile, requirements listed below. Or in the achievements description.
+
+## Savefile Stars
+Just like the New Super Mario Bros. games have multiple stars on a savefile, so does this hack. There's five stars total and here's the list:
+- Star 1: Catch all Boos
+- Star 2: Collect all Star Pieces
+- Star 3: Clear all Red Coin Challenges
+- Star 4: Reach Rank A
+- Star 5: Reach Rank S
+In addition, by reaching rank S+ all the stars become golden.
