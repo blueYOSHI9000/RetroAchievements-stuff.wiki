@@ -44,6 +44,8 @@ The achievements are designed around this, no achievement will require you to do
 # Story
 Get to the end. Congrats.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446461.png">
+
 <big><pre>
 [He Knows About Timed Hits! (3)](https://retroachievements.org/achievement/446746)
 _Defeat Crump in only 2 attacks._
