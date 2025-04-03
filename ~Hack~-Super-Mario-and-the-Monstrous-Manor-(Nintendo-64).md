@@ -14,7 +14,7 @@
     <td>all non-progression cheevos, technically - otherwise 18</td>
 </tr><tr>
     <td>Hardest achievement of the set</td>
-    <td><a href="https://retroachievements.org/achievement/504573"><img height="25px" align="left" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Badges/01-Ch%20-%20Dry%20Bones%20No%20Miss%20v5.png?raw=true">Wicked Aim</a> (25)</td>
+    <td><a href="https://retroachievements.org/achievement/504578"><img height="25px" align="left" src="https://media.retroachievements.org/Badge/576600.png">Harmles Haunting</a> (25)</td>
 </tr></table>
 
 ## Table of Contents
