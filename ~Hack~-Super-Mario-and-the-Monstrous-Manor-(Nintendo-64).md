@@ -41,8 +41,22 @@ The set has some achievements and even more points. If you're reading this text 
 Note: Achievements that are only missable by going past a point-of-no-return are **not** marked as missable!  
 The achievements are designed around this, no achievement will require you to do something across a point of no return, so as long as you have a savefile before a point of no return you can go back and get everything.
 
-# Story
-Get to the end. Congrats.
+# Monstrous Manor Achievements
+
+## Floor 1
+**List of Rooms**
+- Outside
+- Mudroom
+- Entrance Hall
+- Foyer
+- Garage
+- Hallway
+- Dining Room
+- Kitchen
+- Hallway #2
+- [optional] Living Room
+- Study
+- Library
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/446461.png">
 
@@ -51,7 +65,7 @@ Get to the end. Congrats.
 _Defeat Crump in only 2 attacks._
 </pre></big>
 
-# List of all collectables
+# Monstrous Manor Collectables
 This section lists all bronze, silver & gold coins, all blue coin switches and all golden goombas.
 There are other "non-special" coins like the ones you get for groundpounding the shelves in the Dining Room (F1), however those aren't needed for the achievements and as such aren't listed here. Good luck finding them though, if you want them.
 
