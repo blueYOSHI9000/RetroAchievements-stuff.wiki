@@ -43,7 +43,11 @@ The achievements are designed around this, no achievement will require you to do
 
 # Story
 Get to the end. Congrats.
-<img align="right" height="100px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/01%20-%20F1%20Mudroom%20-%20Bronze%201.png?raw=true" />
+
+<big><pre>
+[He Knows About Timed Hits! (3)](https://retroachievements.org/achievement/446746)
+_Defeat Crump in only 2 attacks._
+</pre></big>
 
 # List of all collectables
 This section lists all bronze, silver & gold coins, all blue coin switches and all golden goombas.
