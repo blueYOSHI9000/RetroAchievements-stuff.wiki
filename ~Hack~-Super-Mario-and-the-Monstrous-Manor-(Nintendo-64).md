@@ -359,7 +359,7 @@ Don't fail now.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
 
 <big><pre>
-[Red Coins Found (10)](https://retroachievements.org/achievement/504589)
+[Final Red Coins (10)](https://retroachievements.org/achievement/504589)
 _Complete the first red coin challenge on floor 3._
 </pre></big>
 Just like the previous one, this one is easy to find, as long as both previous Challenges were completed.
@@ -451,7 +451,7 @@ Can be found in the hallway on floor 3 that leads to the Music Room & Game Room.
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
 
 <big><pre>
-[Red Coins Found (10)](https://retroachievements.org/achievement/504589)
+[Final Red Coins (10)](https://retroachievements.org/achievement/504589)
 _Complete the first red coin challenge on floor 3._
 </pre></big>
 Can be easily accessed on the attic once the boss has been defeated.
