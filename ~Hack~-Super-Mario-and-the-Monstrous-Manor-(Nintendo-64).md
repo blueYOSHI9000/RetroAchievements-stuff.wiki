@@ -20,13 +20,59 @@
 ## Table of Contents
 <table>
   <tr><td>1 <a href="#introduction">Introduction</a></td></tr>
-  <tr><td><details><summary>2 <a href="#list-of-all-collectables">List of all collectables</a></summary><br>
+  <tr><td>2 <a href="#point-of-no-returns">Point of No Returns</a></td></tr>
+  <tr><td>3 <a href="#miscellaneous-achievements">Miscellaneous Achievements</a></td></tr>
+  <tr><td>3.1 <a href="#challenges">Challenges</a></td></tr>
+  <tr><td>3.2 <a href="#universal-achievements">Universal Achievements</a></td></tr>
+  <tr><td><details><summary>4 <a href="#monstrous-manor-achievements">Monstrous Manor Achievements</a></summary><br>
     <table>
-      <tr><td>2.1 <a href="#area-1-floor-1">Area 1 (Floor 1)</a></td></tr>
-      <tr><td>2.2 <a href="#area-2-floor-2-outside">Area 2 (Floor 2, Outside)</a></td></tr>
-      <tr><td>2.3 <a href="#area-3-playset">Area 3 (Playset)</a></td></tr>
-      <tr><td>2.4 <a href="#area-4-floor-3-basement">Area 4 (Floor 3, Basement)</a></td></tr>
-      <tr><td>2.5 <a href="#area-5-mind">Area 5 (Mind)</a></td></tr>
+      <tr><td>4.1 <a href="#area-1-floor-1">Area 1 (Floor 1)</a></td></tr>
+      <tr><td>4.2 <a href="#area-2-floor-2-outside">Area 2 (Floor 2, Outside)</a></td></tr>
+      <tr><td>4.3 <a href="#area-3-playset">Area 3 (Playset)</a></td></tr>
+      <tr><td>4.4 <a href="#area-4-floor-3">Area 4 (Floor 3)</a></td></tr>
+      <tr><td>4.4 <a href="#area-4-basement">Area 4 (Basement)</a></td></tr>
+    </table></details></td></tr>
+  <tr><td>5 <a href="#list-of-all-journals-in-the-monstrous-manor">List of all journals in the Monstrous Manor</a></td></tr>
+  <tr><td><details><summary>6 <a href="#red-coin-challenges">Red Coin Challenges</a></summary><br>
+    <table>
+      <tr><td>6.1 <a href="#red-coin-challenge-1">Red Coin Challenge #1</a></td></tr>
+      <tr><td>6.2 <a href="#red-coin-challenge-2">Red Coin Challenge #2</a></td></tr>
+      <tr><td>6.3 <a href="#red-coin-challenge-3">Red Coin Challenge #3</a></td></tr>
+    </table></details></td></tr>
+  <tr><td>7 <a href="#list-of-boos">List of Boos</a></td></tr>
+  <tr><td><details><summary>8 <a href="#list-of-playset-star-coins">List of Playset Star Coins</a></summary><br>
+    <table>
+      <tr><td>8.1 <a href="#the-city">The City</a></td></tr>
+      <tr><td>8.2 <a href="#the-terrarium">The Terrarium</a></td></tr>
+      <tr><td>8.3 <a href="#the-cave">The Cave</a></td></tr>
+      <tr><td>8.4 <a href="#snowglobe">Snowglobe</a></td></tr>
+      <tr><td>8.4 <a href="#the-city-past-the-bridge">The City (Past the Bridge)</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary>9 <a href="#monstrous-manor-collectables">Monstrous Manor Collectables</a></summary><br>
+    <table>
+      <tr><td>9.1 <a href="#area-1-floor-1-1">Area 1 (Floor 1)</a></td></tr>
+      <tr><td>9.2 <a href="#area-2-floor-2-outside-1">Area 2 (Floor 2, Outside)</a></td></tr>
+      <tr><td>9.3 <a href="#area-3-playset-1">Area 3 (Playset)</a></td></tr>
+      <tr><td>9.4 <a href="#area-4-floor-3-basement">Area 4 (Floor 3, Basement)</a></td></tr>
+    </table></details></td></tr>
+  <tr><td>10 <a href="#monstrous-mind-achievements">Monstrous Mind Achievements</a></td></tr>
+  <tr><td>11 <a href="#monstrous-mind-collectables">Monstrous Mind Collectables</a></td></tr>
+  <tr><td>12 <a href="#Finale">Finale</a></td></tr>
+  <tr><td><details><summary>13 <a href="#marios-manor">Mario's Manor</a></summary><br>
+    <table>
+      <tr><td>13.1 <a href="#rank-requirements">Rank Requirements</a></td></tr>
+      <tr><td>13.2 <a href="#savefile-stars">Savefile Stars</a></td></tr>
+      <tr><td><details><summary>13.3 <a href="#rank-rewards--achievements">Rank Rewards & Achievements</a></summary><br>
+        <table>
+          <tr><td>13.3.1 <a href="#rank-f-less-than-5000-coins">Rank F</a></td></tr>
+          <tr><td>13.3.2 <a href="#rank-e-5000-coins-or-more">Rank E</a></td></tr>
+          <tr><td>13.3.3 <a href="#rank-d-7500-coins-or-more">Rank D</a></td></tr>
+          <tr><td>13.3.4 <a href="#rank-c-10000-coins-or-more">Rank C</a></td></tr>
+          <tr><td>13.3.5 <a href="#rank-b-12000-coins-or-more">Rank B</a></td></tr>
+          <tr><td>13.3.6 <a href="#rank-a-13500-coins-or-more">Rank A</a></td></tr>
+          <tr><td>13.3.7 <a href="#rank-s-15000-coins-or-more">Rank S</a></td></tr>
+          <tr><td>13.3.8 <a href="#rank-s-17500-coins-or-more">Rank S+</a></td></tr>
+        </table></details></td></tr>
     </table></details></td></tr>
 </table>
 
@@ -37,8 +83,8 @@ The story starts with Mario ending up at a haunted mansion, the mansions owner P
 The set has some achievements and even more points. If you're reading this text then either you're snooping around some WIP guide or a *certain someone* forgot to update this paragraph before publishing it. Couldn't be me though.
 
 # Point of No Returns
-**Watch Out!** This game has point of no returns. It gets kinda hard to explain it without spoilering everything but the games opens a text-box clearly mentioning that it is in fact a point of no return. So as long as you don't mash through text you should notice them. There's also a save-point immediately before it so you can just save, and ideally, backup the savefile (the game has three save slots, make use of them!)  
-Note: Achievements that are only missable by going past a point-of-no-return are **not** marked as missable!  
+**Watch Out!** This game has point of no returns. It gets kinda hard to explain it without spoiling everything but the game opens a text-box clearly mentioning that it is in fact a point of no return, so as long as you don't mash through text you should notice them. There's also a save-point immediately before it so you can just save and, ideally, backup the savefile (the game has three save slots, make use of them!)  
+Note: This makes *every* achievement in the set missable! Even unmarked achievements will be missable past the point of no returns.  
 The achievements are designed around this, no achievement will require you to do something across a point of no return, so as long as you have a savefile before a point of no return you can go back and get everything.
 
 # Miscellaneous Achievements
@@ -458,6 +504,20 @@ Can be easily accessed on the attic once the boss has been defeated.
 
 [ENTER RED COIN GUIDE HERE]
 
+# List of Boos
+
+# List of Playset Star Coins
+
+## The City
+
+## The Terrarium
+
+## The Cave
+
+## Snowglobe
+
+## The City (Past the Bridge)
+
 # Monstrous Manor Collectables
 This section lists all bronze, silver & gold coins, all blue coin switches and all golden goombas.
 There are other "non-special" coins like the ones you get for groundpounding the shelves in the Dining Room (F1), however those aren't needed for the achievements and as such aren't listed here. Good luck finding them though, if you want them.
@@ -635,7 +695,6 @@ _Collect all 5 green Star Pieces in the Playset._
 
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Goomba.png?raw=true">When on the self-building brick path towards the "Touring the Neighborhood" Star Coin, walk behind the second building to find a golden box, open it to receive a golden goomba, if you can catch them at least!<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/31%20-%20PL%20The%20City%20-%20Goomba%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/31%20-%20PL%20The%20City%20-%20Goomba%201.png?raw=true"></a>
-
 
 ### The Terrarium
 <img height="25px" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Bronze.png?raw=true">Follow the path with the swings and jump down to an empty, flat spot on the slope.<br>
@@ -877,6 +936,15 @@ Once you beat the game Professor T. builds a new manor with all the money Mario 
 - Rank S (15'000 coins or more)
 - Rank S+ (17'500 coins or more)
 
+## Savefile Stars
+Just like the New Super Mario Bros. games have multiple stars on a savefile, so does this hack. There's five stars total and here's the list:
+- Star 1: Catch all Boos
+- Star 2: Collect all Star Pieces
+- Star 3: Clear all Red Coin Challenges
+- Star 4: Reach Rank A
+- Star 5: Reach Rank S
+In addition, by reaching rank S+ all the stars become golden.
+
 ## Rank Rewards & Achievements
 Every manor, no matter the rank, has a big coin & rank display, a star display and all the collected cages on the floor. All Ranks will naturally have what the previous also had.
 
@@ -970,13 +1038,4 @@ The final rank! Unfortunately there's nothing different here aside from it just 
 [Loaded Closet (10)](https://retroachievements.org/achievement/505370)
 _Get all 5 golden stars on your savefile by reaching rank S+ (17'500 coins or more), catching all boos, collecting all Star Pieces and clearing all 3 Red Coin Challenges._
 </pre></big>
-Get all 5 golden stars on you savefile, requirements listed below. Or in the achievements description.
-
-## Savefile Stars
-Just like the New Super Mario Bros. games have multiple stars on a savefile, so does this hack. There's five stars total and here's the list:
-- Star 1: Catch all Boos
-- Star 2: Collect all Star Pieces
-- Star 3: Clear all Red Coin Challenges
-- Star 4: Reach Rank A
-- Star 5: Reach Rank S
-In addition, by reaching rank S+ all the stars become golden.
+Get all 5 golden stars on you savefile, requirements listed [above](#savefile-stars).
