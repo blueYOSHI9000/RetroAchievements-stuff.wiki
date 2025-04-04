@@ -126,6 +126,7 @@ _Clear Challenge #4 in under 2:00, access it on the title-screen._
 [Swift Mind (10)](https://retroachievements.org/achievement/504618)
 _Clear Challenge #5 in under 2:00, access it on the title-screen._
 </pre></big>
+
 These achievements don't require a blank savefile, they'll still trigger even if you have previous high-scores.  
 Good luck!
 
@@ -139,7 +140,7 @@ These can be gotten at any point in the game, as long as you still have opportun
 _Hit a blue coin switch and collect all of its blue coins to earn a 25 coin bonus._
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576572.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577014.png">
 
 <big><pre>
 [Golden Surprise (1)](https://retroachievements.org/achievement/504596)
@@ -152,7 +153,8 @@ _Catch your first golden goomba. How many others can you find?_
 [Boo Bonus (1)](https://retroachievements.org/achievement/504613)
 _Clear a room with the maximum multiplier while having collected at least 1 coin._
 </pre></big>
-"Boo Bonus" can also be gotten in a boss fight as those already have a 100 coin reward.
+
+"Boo Bonus" can also be gotten in boss fights with a multiplier as those have a default coin count of 100 (don't get hit, that's a *huge* bonus right there!).
 
 # Monstrous Manor Achievements
 
@@ -175,7 +177,10 @@ _Clear a room with the maximum multiplier while having collected at least 1 coin
 [Selective Scholar (10)](https://retroachievements.org/achievement/504601)
 _Reach the end of the Study on floor 1 while only stepping on books with the same color. Color will be chosen on the first book you land on, head to the starting platform to reset._
 </pre></big>
-Add text here. Useful text.
+
+Reach the end while only hopping on the same colored books. Meaning, if you first jump on a red book then you can only jump on red books until the end of the room. An important note is **that the flying books have random colors**. You can reset the game if you want different colors, however I can assure you that any layout is possible. Even on the last three giant books, you can reach the top while only using any one of them. Try all three colors first, maybe a less obvious one ended up being easier than the one you thought of first!
+
+[ENTER YOUTUBE VIDEO HERE]
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576574.png">
 
@@ -190,7 +195,8 @@ _Defeat Dry Bones in the Library without missing a single throw._
 [Wicked Smart (10)](https://retroachievements.org/achievement/504566)
 _Defeat the wicked Dry Bones in the Library to gain access to floor 2._
 </pre></big>
-Be smart, be good.
+
+The first boss! Here you gotta dodge the fire & books until a bigger, sparkling book is thrown; use that and throw it back. Ideally you hit the center target first and then the two outer ones as the center one is the hardest. Once the Dry Bone's cap is gone you gotta hit 'em two more times, try to do a straight shot when he's on the side. Diagonal shots are really hard to aim and Dry Bones stays the longest in one spot on the two sides so that's the ideal way to do it. If you're struggling, don't panic because the achievement doesn't invalidate when you drop your book or when it despawns, it will only fail when you threw it and missed so take your time and aim carefully!
 
 ## Area 2 (Floor 2, Outside)
 **List of rooms**
@@ -203,6 +209,7 @@ Be smart, be good.
 - Mirror Room
 - Garden
 - Underground
+- [optional] Conservatory
 
 - Bedroom
 - [optional] Wardrobe
@@ -211,7 +218,7 @@ Be smart, be good.
 - Master Bedroom
 - Play Room
 
-After the Balcony there are two paths: Going to the Bathroom or the Bedroom. Both paths have to be done by the end but for now you can choose which one you'll do first.
+The Bathroom to Underground path can be done out of order, even after Area 3. It still is required though, just not immediately.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576861.png">
 
@@ -219,6 +226,7 @@ After the Balcony there are two paths: Going to the Bathroom or the Bedroom. Bot
 [Plumber Without Plumbing (5)](https://retroachievements.org/achievement/509479)
 _Defeat all above-ground enemies in the Bathroom on floor 2 without falling down._
 </pre></big>
+
 Watch out! The floor in front of the entrance will cave in and you'll fall down! Carefully approach it, if you end up on that patch you can jump away and save yourself.
 
 Defeat the three goombas in the starting area, if one falls down the hole then you can ignore that one and just defeat the others, the achievement takes that into account. Afterwards head to the shower area and walljump or triple-jump towards the back left of it to reach the higher-up platforms to defeat the starfishes.  
@@ -237,7 +245,8 @@ _Defeat the cute guardian Poochy and collect a piece of the green key._
 [Deceivingly Useless (5)](https://retroachievements.org/achievement/504574)
 _Defeat Poochy without pressing A and without letting him catch you._
 </pre></big>
-eh
+
+Don't get hit by Poochy while he's chasing you! The trick here is to get a good timing on your B presses, if you rollout at the right time you can get away with room to spare. While Poochy's jumping towards you, run to the side, not away from him to get away more easily. Once he's stuck in the ground you don't have to worry about getting hit as he's no longer chasing you.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576804.png">
 
@@ -246,13 +255,18 @@ eh
 _Find and get rid of the boo in the Conservatory near the garden._
 </pre></big>
 
+Walk through all flowers in the garden to unlock the door to the Conservatory.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576578.png">
 
 <big><pre>
-[Careful Cultivator (25)](https://retroachievements.org/achievement/504603)
+[Careful Cultivator (10)](https://retroachievements.org/achievement/504603)
 _Defeat all enemies in the Conservatory on floor 1 without dropping the Sunstone once you pick it up._
 </pre></big>
-Be careful, I suppose.
+
+Better go back to the Dog House and save! Otherwise the backtracking could get annoying. Use the hole in the ground closest to the Conservatory entrance to get back there.
+
+Once inside you are free to do as you please *until you pick up the Sunstone*. You can go to the higher platform to defeat the goombas first (use a side-flip to a walljump while holding back to get there) if you want to. However, once you pick up the Sunstone, you can *not* drop it and that includes getting hit as Mario will immediately drop it! The only big tip is to not care about the Piranha Plant behind the pillar as you can just drop down from above to get it easily.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576578.png">
 
@@ -267,7 +281,8 @@ _Defeat the bouncing mad Shadow Ball and collect a piece of the green key._
 [Sprinting in the Shadows (10)](https://retroachievements.org/achievement/504575)
 _Defeat the Shadow Ball in the Master Bedroom on floor 2 in under 1:30 minutes._
 </pre></big>
-Speedy.
+
+The white dots are always in the same spot, remember where they are to get there faster. Also, you can get hit immediately after jumping on the Shadow Ball if an enemies in the way, defeating some of the Snifits might be worthwhile.
 
 ## Area 3 (Playset)
 **List of rooms**
@@ -278,6 +293,7 @@ Speedy.
 - Snowglobe
 - Ice Castle
 - The City (Past the Bridge)
+- [optional] House
 - [optional] The Gallery
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576582.png">
@@ -286,7 +302,12 @@ Speedy.
 [Straight to the Store (4)](https://retroachievements.org/achievement/504575)
 _In The City, reach the inside of the store cointaining the "Shopping Spree" star without landing on the brown brick blocks behind it._
 </pre></big>
-Do a walljump.
+
+First, hit the ! Switch that opens the back side of the Stores, as you would normally. Then there's two ways (and possibly more) to get to the star:
+- Go back to the entrance to The City, jump over to the backside of the store and climb up the chain. Once up you can triple-jump into a walljump to reach the highest store backside with the star in it.
+- Follow the swings, close to where the ! Switch was, when you get to the Star Coin on that route you can long jump onto the roof of the store and walk over to the store backside with the Star Coin in it.
+
+You can still get this achievement even after the Star Coin was gotten, just reach the same place the Star Coin was at, which is the empty store with some garbage in it.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576583.png">
 
@@ -294,7 +315,8 @@ Do a walljump.
 [Avoiding the Neighborhood (2)](https://retroachievements.org/achievement/504604)
 _In The City, reach the platform with a swing and a star on it without using the block path that leads to it._
 </pre></big>
-Do a long jump.
+
+The Star Coin in question can is far away from the city with a swing and a Star Coin on it. To reach it without using the self-building brick block path leading to it, walk on the other brick path that leads to the sling shot. Wall jump up the brick blocks and follow the path, once you're behind the green building you can long jump over there.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576585.png">
 
@@ -302,7 +324,8 @@ Do a long jump.
 [Sunny Coin Collection (2)](https://retroachievements.org/achievement/504599)
 _Collect all 60 green coins in The Terrarium of the Playset._
 </pre></big>
-Gotta collect 'em all.
+
+Most of green coins in The Terrarium are on one of the three paths (the two cliff paths and the cave). A couple more can be found below the boulders (use the Bomb Chuckyas to demolish them!) and some are just lying around on the ground.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576586.png">
 
@@ -310,7 +333,8 @@ Gotta collect 'em all.
 [Snowy Coin Collection (2)](https://retroachievements.org/achievement/504600)
 _Collect all 60 green coins in The Terrarium of the Playset._
 </pre></big>
-Wanna see me do it again?
+
+The Snowglobe green coins are scattered around the poison lake, on the slide and on the path towards the Ice Castle. A couple easily missable ones are in a small alcove above the ice cave with the gold coin painting. Another set can be found next to the Ice Castle entrance between the Castle and the wall.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576594.png">
 
@@ -318,7 +342,8 @@ Wanna see me do it again?
 [Scattered Red Coins (25)](https://retroachievements.org/achievement/504587)
 _Complete the first red coin challenge on floor 1._
 </pre></big>
-[LINK TO RED COIN SECTION]
+
+Can be found in the Ice Castle, more info can be found in the [Red Coin Challenge #1 section](#red-coin-challenge-1).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577012.png">
 
@@ -326,7 +351,11 @@ _Complete the first red coin challenge on floor 1._
 [Sharp Shooter (5)](https://retroachievements.org/achievement/509581)
 _Hit at least 70 enemies in The Gallery in the Playset past the bridge. NOTE: Can only be done once._
 </pre></big>
-Shoot sharp and fast. And a lot of them.
+
+Save before going inside the building! **This can only be done once!!**  
+
+Aiming is the hardest part here as the cannonballs are always shot away from the center. If you're aiming on the left side of the screen then the cannonballs will shoot further left than the cursor, opposite on the right side.  
+Every enemy is worth one coin and you can't lose coins. Well, the multiplier goes down but that isn't relevant for the achievement. Goombas dissappear the fastest so those should usually be the priority, followed by the black Shy Guys and Snifits are last as they don't dissappear (though they can block new ones from appearing).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576760.png">
 
@@ -341,6 +370,8 @@ _Defeat the city-destroying Evil Giant Shyguy and collect a piece of the green k
 [Threatening Fall (5)](https://retroachievements.org/achievement/504576)
 _Defeat the Evil Giant Shyguy in the Playset without falling down, touching spikes or dying._
 </pre></big>
+
+Jump carefully and this shouldn't be too big an issue. The hardest parts are the smaller pillars in the second section which can be cleared with fast jumps and the beginning of the third section. Don't try and skip a platform at the beginning of the third section, the bullet bills *will* get you for that!
 
 ## Area 4 (Floor 3)
 **List of rooms**
@@ -361,8 +392,9 @@ _Defeat the Evil Giant Shyguy in the Playset without falling down, touching spik
 [Red Coin Panic (10)](https://retroachievements.org/achievement/504588)
 _Complete the first red coin challenge on floor 2._
 </pre></big>
-Don't worry, way easier to find this time. In fact, you'll probably find it on accident. Do note that the first challenge has to be completed before this one can be done.
-[ENTER LINK]
+
+Don't worry, way easier to find this time. In fact, you'll probably find it on accident. Do note that the first challenge has to be completed before this one can be done.  
+More info can be found in the [Red Coin Challenge #2 section](#red-coin-challenge-2).
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576588.png">
 
@@ -371,13 +403,16 @@ Don't worry, way easier to find this time. In fact, you'll probably find it on a
 _Find and get rid of the boo in the Treehouse on floor 3._
 </pre></big>
 
+Find the hidden switch in the Morning Room to find the Treehouse.
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576759.png">
 
 <big><pre>
 [Tower Climber (2)](https://retroachievements.org/achievement/504608)
 _Reach the high-up platform with a bronze coin on it in the Treehouse on floor 3 without crossing the gap in the middle. Stand on the entrance platform to reset._
 </pre></big>
-Many walljumps.
+
+When entering the room, walk to the right and wall jump up that wooden tower. Use D-Pad Down to align the camera, then use a sideflip towards the wooden beam to get the best angle. Once at the top, long jump on the long wooden branch and jump to the small platform with a bronze coin on it. Warning, the wooden branch is slippery and you'll start sliding!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576589.png">
 
@@ -385,7 +420,8 @@ Many walljumps.
 [Way Too Hot (10)](https://retroachievements.org/achievement/504607)
 _Reach the end of the Sauna on floor 3 within 40 seconds without falling into the lava. Stand on the entrance platform to reset._
 </pre></big>
-Be fast. Real fast. But also a bit careful.
+
+Kick off the bullies in the first area first before attempting this, not required but it will be less annoying without them. Once in the second area, use kicks in the air and double jumps to cross the platforms and the lava easily while still being fast. Once higher up, use a couple long jumps to get closer to the end faster. Finally, a couple double jumps and kicks to reach the door and you should be good.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576761.png">
 
@@ -400,7 +436,8 @@ _Defeat the furious Big Bully to gain access to the basement._
 [Burned Buttons (5)](https://retroachievements.org/achievement/504577)
 _Defeat the Big Bully without pressing either A, B or Z and without getting hit._
 </pre></big>
-Don't fail now.
+
+Walk to a lava geyser to make the Big Bully walk into it. When the Big Bully is jumping around the platforms will sink wherever they land, meaning from here on out you always have to look forwards to avoid running into a dead-end!
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
 
@@ -408,8 +445,9 @@ Don't fail now.
 [Final Red Coins (10)](https://retroachievements.org/achievement/504589)
 _Complete the first red coin challenge on floor 3._
 </pre></big>
-Just like the previous one, this one is easy to find, as long as both previous Challenges were completed.
-[ENTER LINKO]
+
+Just like the previous one, this one is easy to find, as long as both previous Challenges were completed.  
+More info can be found in the [Red Coin Challenge #3 section](#red-coin-challenge-3).
 
 ## Area 4 (Basement)
 **List of rooms**
@@ -430,6 +468,7 @@ Just like the previous one, this one is easy to find, as long as both previous C
 [Golden Password (1)](https://retroachievements.org/achievement/505362)
 _Enter the correct secret password in the basement to find a golden goomba._
 </pre></big>
+
 Be careful! Once you get the chance to enter a password, you gotta find the correct one first! There are multiple solutions as it's more of a puzzle than a password (to be precise, each line requires a total of 5, that's all). The password can be found in the Root Cellar.  
 If you missed this, there is a glitch to skip right to the basement, [VIDEO WILL BE PASTED INTO THE GUIDE LATER].
 
@@ -439,6 +478,7 @@ If you missed this, there is a glitch to skip right to the basement, [VIDEO WILL
 [No Laundry Left Behind (25)](https://retroachievements.org/achievement/504606)
 _Fill all tumble dryers in the basement's Laundry Room without wasting a single piece of laundry. Reset game or exit basement to reset._
 </pre></big>
+
 Good luck.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576601.png">
@@ -454,7 +494,8 @@ _Survive the haunted elevator in the basement. - POINT OF NO RETURN UP AHEAD, ev
 [Harmless Haunting (25)](https://retroachievements.org/achievement/504578)
 _Survive the haunted elevator in the basement without taking damage._
 </pre></big>
-lmao. Have fun.
+
+This ones hard, I wish you the best.
 
 **POINT OF NO RETURN UP AHEAD**
 This is the time to backtrack all Monstrous Manor collectables achievements. They're all listed below.
@@ -466,6 +507,7 @@ This is the time to backtrack all Monstrous Manor collectables achievements. The
 [Ambitious Imperfection (1)](https://retroachievements.org/achievement/504612)
 _Read all 8 Journal Entries in the Monstrous Mansion in one session._
 </pre></big>
+
 Read all of it.
 [INSERT LIST HERE]
 
@@ -505,18 +547,69 @@ Can be easily accessed on the attic once the boss has been defeated.
 [ENTER RED COIN GUIDE HERE]
 
 # List of Boos
+- **Area 1 (Floor 1)**
+    - Garage
+    - Dining Room
+    - Kitchen
+    - Living Room
+    - Library (BOSS)
+- **Area 2 (Floor 2, Garden)**
+    - Bathroom
+    - Den & Mirror Room
+    - *[optional]* Conservatory
+    - Bedroom
+    - Office
+    - Master Bedroom (BOSS)
+- **Area 3 (Playset)**
+    - *[optional]* The Cave
+    - Ice Castle
+    - *[optional]* The Gallery
+    - The City (Past the Bridge) (BOSS)
+- **Area 4 (Floor 3)**
+    - Game Room
+    - *[optional]* Treehouse
+    - Theater
+    - Attic (BOSS)
+- **Area 4 (Basement)**
+    - Laundry Room
+
+**Optional Room Locations:**
+- Conservatory: In the garden, walk through all flowers to open a new door to the Conservatory.
+- The Cave: Inside the Playset cave, all the way at the bottom.
+- The Gallery: Found in The City (Past the Bridge), in one of the two buildings before the Evil Giant Shyguy boss fight.
+- Treehouse: Hit a hidden switch in the Morning Room behind an invisible wall to open the window that leads to the Treehouse.
 
 # List of Playset Star Coins
 
 ## The City
+- Swinging Through The City
+- Wildlife in the Garden
+- Touring the Neighborhood
+- Behind The Block Wall
+- Shopping Spree
 
 ## The Terrarium
+- 50 Green Coins
+- East Side Path of the Terrarium
+- Behind The Waterfall
+- The Sandy Secret
+- Underwater Bomb Excavation
 
 ## The Cave
+- The Mole's Hideout
+- An Alternate Route
 
 ## Snowglobe
+- The Poisonous Boo Coins
+- The Path of the Snowflakes
+- Under the Globe
+- The Ice Castle
+- 50 Green Coins
 
 ## The City (Past the Bridge)
+- Slidin' Around
+- An Unexpected Car *(On the side of the building housing The Gallery)*
+- The Shooting Gallery
 
 # Monstrous Manor Collectables
 This section lists all bronze, silver & gold coins, all blue coin switches and all golden goombas.
@@ -837,6 +930,7 @@ Missable: **!!MISSABLE!! Not required for any achievements.**
 [Avoid Box Stay Dizzy (5)](https://retroachievements.org/achievement/504610)
 _Defeat all enemies in The Laboratory of the Monstrous Mind without picking up a box._
 </pre></big>
+
 dizzy. neat.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576603.png">
@@ -845,6 +939,7 @@ dizzy. neat.
 [Golden Mind (1)](https://retroachievements.org/achievement/504598)
 _Find the Golden Goomba in the Observatory of the Monstrous Mind._
 </pre></big>
+
 Can be found on one of the wooden planks in the Observatory, it is the only wooden plank that stays until the end. NOTE: This can no longer be gotten once the Observatory is left.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577019.png">
@@ -853,6 +948,7 @@ Can be found on one of the wooden planks in the Observatory, it is the only wood
 [Infallible Intellect (10)](https://retroachievements.org/achievement/504611)
 _Starting at The Mind Palace; reach The Laboratory, the Observatory and the carpet ride at the end without falling down._
 </pre></big>
+
 jump good.
 
 **POINT OF NO RETURN UP AHEAD**
@@ -962,6 +1058,7 @@ Two small hallways that do not connect to eachother have been added! On one side
 [Poor Reader (1)](https://retroachievements.org/achievement/505363)
 _Reach at least rank E (5000 coins or more) and write something down in Mario's Journal in the Living Room._
 </pre></big>
+
 Read the diary in the Living Room and write something down. Wanna know what Mario wrote down? Who knows, probably thinking about what Luigi's up to, as usual.
 
 ### Rank D (7'500 coins or more)
@@ -974,6 +1071,7 @@ The professor is proud, you've done it! He could've done more with more coins bu
 [Broke Puzzle (2)](https://retroachievements.org/achievement/505364)
 _Reach at least rank D (7'500 coins or more) and clear the kitchen puzzle in Mario's Manor._
 </pre></big>
+
 Not too hard, just push all 3 cubes to the end and the fridge will open! What's inside the fridge you ask? Finish the puzzle and you'll see! Or the camera clipped through and you already saw it, ah well.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577022.png">
@@ -982,6 +1080,7 @@ Not too hard, just push all 3 cubes to the end and the fridge will open! What's 
 [Broke TV (5)](https://retroachievements.org/achievement/505365)
 _Reach at least rank D (7'500 coins or more) and get at least 10 points in the TV-Peepa minigame found in the Living Room._
 </pre></big>
+
 This ones tricky! Either do a screenshot or, and this is more fun, write down the numbers in order on a notepad. Pay attention to at least two numbers at the end and, ideally, write those down too so you can figure out where each number is. Once you got that it's just patience and not screwing up, just like everything else in live.
 
 ### Rank C (10'000 coins or more)
@@ -993,6 +1092,7 @@ A full Lounge got built! It includes a full Sound Test and a giant Gold Mario st
 [Fine Statue (1)](https://retroachievements.org/achievement/505366)
 _Reach at least rank C (10'000 coins or more) and stand atop the big statue in the Living Room._
 </pre></big>
+
 Climb the statue all the way to the top. On the swings it's best to hold back a little to not overshoot it. Once on the final set of books, double jumps with a kick are the safest by far.  
 If you reached Rank A as well, try going to the basement and hitting the switch. Maybe it'll make it easier, or maybe it's more difficult for you but it's worth a shot!
 
@@ -1005,6 +1105,7 @@ A new minigame can be found in the newly added Entertainment Room.
 [Comfortable Shooting (5)](https://retroachievements.org/achievement/505367)
 _Reach at least rank B (12'000 coins or more) and get at least 250 points in the Shooting Gallery minigame found in the Entertainment Room._
 </pre></big>
+
 Once again, the aim isn't too accurate but you'll get used to it after a couple tries. Just watch out as this time points will be removed for each hit taken! So don't ignore any Snifits when you see them!
 
 ### Rank A (13'500 coins or more)
@@ -1016,6 +1117,7 @@ A brand new basement with another new minigame and wait, is that a gravity switc
 [Successful Chase (5)](https://retroachievements.org/achievement/505368)
 _Reach at least rank A (13'500 coins or more) and get at least 30 points in the Chase minigame found in the Basement._
 </pre></big>
+
 Make careful jumps while running away as any ledge-grab can be your last.
 
 ### Rank S (15'000 coins or more)
@@ -1027,6 +1129,7 @@ The professor is proud and pulled all the stops this time! And with it you final
 [Loaded Closet (5)](https://retroachievements.org/achievement/505369)
 _Reach at least Rank S (15'000 coins or more) and change your costume in the bedroom._
 </pre></big>
+
 Use the door in the upstairs bedroom to change your costume. Wonder what kinda closet that is to get you *that*.
 
 ### Rank S+ (17'500 coins or more)
@@ -1038,4 +1141,5 @@ The final rank! Unfortunately there's nothing different here aside from it just 
 [Loaded Closet (10)](https://retroachievements.org/achievement/505370)
 _Get all 5 golden stars on your savefile by reaching rank S+ (17'500 coins or more), catching all boos, collecting all Star Pieces and clearing all 3 Red Coin Challenges._
 </pre></big>
-Get all 5 golden stars on you savefile, requirements listed [above](#savefile-stars).
+
+Get all 5 golden stars on you savefile, requirements listed in the [Savefile Stars section](#savefile-stars) or in the achievement description. Getting all stars isn't really a worry as it'd be way more impressive to reach Rank S+ *without* getting all stars on your savefile.
