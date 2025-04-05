@@ -337,7 +337,7 @@ Most of green coins in The Terrarium are on one of the three paths (the two clif
 _Collect all 60 green coins in The Terrarium of the Playset._
 </pre></big>
 
-The Snowglobe green coins are scattered around the poison lake, on the slide and on the path towards the Ice Castle. A couple easily missable ones are in a small alcove above the ice cave with the gold coin painting. Another set can be found next to the Ice Castle entrance between the Castle and the wall.
+The Snowglobe green coins are scattered around the poison lake, on the slide and on the path towards the Ice Castle. A couple easily missable ones are on the path to the slide, there's a couple in a small alcove above the small cave and right behind that is another set. Another set can be found next to the Ice Castle entrance between the Castle and the wall.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576594.png">
 
@@ -573,6 +573,11 @@ They can be read in any order.
 
 # Red Coin Challenges
 
+**Red Coin Types**
+
+- !-Switch: Reset room to reset the !-Switch faster.
+- Speedy Five: The speed between the particle matters.
+
 ## Red Coin Challenge #1
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576594.png">
 
@@ -582,7 +587,14 @@ _Complete the first red coin challenge on floor 1._
 </pre></big>
 Enter the Ice Castle in the Snowglobe. Near the yellow chair towards the end there's a hole in the wall, jump through it to land on narrow pathways at the top. Sneak over to the iron chain to climb up. One you reach the top you'll find yourself back in the kitchen. The door inside the Pantry is now open, go inside to start the first Red Coin Challenge!
 
-[ENTER RED COIN HINTS HERE]
+1. [Kitchen] Speedy Five - On the section with the goop.
+2. [Parlor] Red Object - Hit the red shield on the wall.
+3. [Entrance Hall] !-Switch - Close to the Mudroom.
+4. [Entrance Hall] Buried - Near the table there's a red dot on the ground, ground pound it.
+5. [Library] Particle Buried - Near the table next to the staircase.
+6. [Library] !-Switch - Close to the Study.
+7. [Hallway] Flying Red Coin - Between the Kitchen and the Study.
+8. [Dining Room] Spot the Difference - Kick the red coin inside the painting on the wall.
 
 ## Red Coin Challenge #2
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577017.png">
@@ -593,7 +605,14 @@ _Complete the first red coin challenge on floor 2._
 </pre></big>
 Can be found in the hallway on floor 3 that leads to the Music Room & Game Room.
 
-[ENTER RED COIN LIST HERE]
+1. [Lounge] Darkness - In the middle of the room, once dark you can find the real Red Coin on the table.
+2. [Lounge] !-Switch - On the alcove reached through the Master Bedroom, or by using the teleporter below it.
+3. [Bathroom] Speedy Five - Below the floor on the path to the pipe.
+4. [Mirror Room] Red Light - There's a new light detector with a red outline, hit it with some light.
+5. [Master Bedroom] Particle Buried - Near the 3 big crates.
+6. [Bar] Red Object - One of the three barstools in a corner is now red, ground pound that one.
+7. [Office] Flying Red Coin - Try and get it one of the corners of those drawers near the door.
+8. [Balcony] !-Switch - At the back on the lower platforms.
 
 ## Red Coin Challenge #3
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/577018.png">
@@ -604,7 +623,14 @@ _Complete the first red coin challenge on floor 3._
 </pre></big>
 Can be easily accessed on the attic once the boss has been defeated.
 
-[ENTER RED COIN GUIDE HERE]
+1. [Attic] !-Switch - At the back of the room.
+2. [Attic] Particle Buried - Next to one of the two pillars near the entrance.
+3. [Trophy Room] Normal - Behind some glass with a golden Bob-Omb statue, jump through a painting to get there.
+4. [Trophy Room] !-Switch - Close to the Morning Room.
+5. [Game Room] Flying Red Coin - Get it away from the floating blocks and it shouldn't be too bad after that.
+6. [Morning Room] Spot the Difference - On the painting next to the window.
+7. [Theater] Light Out - In the middle of the room, once dark the real red coin will be next to one of those banners on the wall.
+8. [Sauna] Speedy Five - On the platforms in the second section of the room.
 
 # List of Playset Star Coins
 
@@ -795,7 +821,7 @@ _Collect all 5 red Star Pieces on Floor 2._
 
 ## Area 3 (Playset)
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576758_lock.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/576758.png">
 
 <big><pre>
 [Green Playfulness (10)](https://retroachievements.org/achievement/504584)
@@ -898,11 +924,11 @@ _Collect all 5 orange Star Pieces on floor 3 & the basement._
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/58%20-%20BA%20Laundry%20Room%20-%20Bronze%201-2.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/58%20-%20BA%20Laundry%20Room%20-%20Bronze%201-2.png?raw=true"></a>
 
 ### Gym
+<img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">**Requires the room to be cleared.** At the end of a narrow pathway littered with spikey platforms that can (and will) crush you when allowed to. Can only be gotten on normal gravity when the platforms no longer move.<br>
+<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/59%20-%20BA%20Gym%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/59%20-%20BA%20Gym%20-%20Silver%201.png?raw=true"></a>
+
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">**Requires access to the Engine Room.** In the first section, jump to the top of the dumbbells to reach the silver coin awaiting you. Make sure the gravity is set to low.<br>
 <a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/59%20-%20BA%20Gym%20-%20Silver%202.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/59%20-%20BA%20Gym%20-%20Silver%202.png?raw=true"></a>
-
-<img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">**Requires access to the Engine Room.** At the end of a narrow pathway littered with spikey platforms that can (and will) crush you when allowed to. Make sure the gravity is set to low.<br>
-<a href="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots/59%20-%20BA%20Gym%20-%20Silver%201.png"><img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Screenshots%20-%20Scaled/59%20-%20BA%20Gym%20-%20Silver%201.png?raw=true"></a>
 
 ### Engine Room
 <img height="25px" title="Silver Coin" src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/Silver_padRight.png?raw=true">Above the entrance of the room, only reachable with low gravity.<br>
