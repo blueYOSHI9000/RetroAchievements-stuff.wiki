@@ -1,5 +1,7 @@
 <img src="https://github.com/blueYOSHI9000/RetroAchievements-stuff/blob/main/N64%20-%20SM64%20-%20Super%20Mario%20and%20the%20Monstrous%20Manor/Guide%20Images/_title_logo.png?raw=true">
 
+<!-- Original history can be found here: https://github.com/blueYOSHI9000/RetroAchievements-stuff/wiki/~Hack~-Super-Mario-and-the-Monstrous-Manor-(Nintendo-64)/_history -->
+
 # Synopsis
 <table><tr>
     <td>Set Difficulty</td>
@@ -619,7 +621,7 @@ Enter the Ice Castle in the Snowglobe. Near the yellow chair towards the end the
 
 <big><pre>
 [Red Coin Panic (10)](https://retroachievements.org/achievement/504588)
-_Complete the first red coin challenge on floor 2._
+_Complete the second red coin challenge on floor 2._
 </pre></big>
 Can be found in the hallway on floor 3 that leads to the Music Room & Game Room.
 
@@ -637,7 +639,7 @@ Can be found in the hallway on floor 3 that leads to the Music Room & Game Room.
 
 <big><pre>
 [Final Red Coins (10)](https://retroachievements.org/achievement/504589)
-_Complete the first red coin challenge on floor 3._
+_Complete the third red coin challenge on floor 3._
 </pre></big>
 Can be easily accessed on the attic once the boss has been defeated.
 
