@@ -80,9 +80,9 @@
 
 # Chapter 3 #
 
-<img title="StarPiece"> At the Star Port Beach, immediately go right and jump over the hedge to reach a Super Block above the Cuisine Tropicale.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 1-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 1-2.png"><br />
+<img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> At the Star Port Beach, immediately go right and jump over the hedge to reach a Super Block above the Cuisine Tropicale.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 1-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 1-2.png"><br />
 
-<img title="k"> <item SilverCredit> At the Star Port Beach, hit the tree to the right of the staircase.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 2.png"><br />
+<img height="25px" title="Silver Credit" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Silver Card.png"> At the Star Port Beach, hit the tree to the right of the staircase.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 2.png"><br />
 
 <img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Jarboo.png"><img height="25px" title="2 Star Pieces" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece Double.png"> Complete Jarboo's sidequest by defeating 5 Fire Cheeps, which can be fought in the Astral Cave. Jarboo is found standing on the beach.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 3.png"><br />
 
@@ -98,7 +98,7 @@
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a bigger, wooden pillar towards the left of the big ice-wall (later revealed to be the entrance to the Ol' Train Tracks).<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-1 - Navajelo Canyon 5.png"><br />
 
-<img title="k"> <item GoldCredit> Behind a big cactus in the Navajelo Prairie, found next to the graveyard. Won't spawn unless Silver Credit has already been collected.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-2 - Navajelo Prairie 1.png"><br />
+<img height="25px" title="Gold Credit" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Gold Card.png"> Behind a big cactus in the Navajelo Prairie, found next to the graveyard. Won't spawn unless Silver Credit has already been collected.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-2 - Navajelo Prairie 1.png"><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item JellyUltra> Behind the middle bush at the very back of the Navajelo Prairie, found next to the graveyard. **Note:** Only spawns in randomly.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-2 - Navajelo Prairie 2.png"><br />
 
