@@ -196,7 +196,7 @@
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item DizzyDial> In front of the slide that leads to Arinaka Temple.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 4.png"><br />
 
-<img title="sq"> Inside a small treasure chest right outside the Bamboo Grove. Bring it to Master Koopello.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 6.png"><br />
+<img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Koopello.png"><img height="25px" title="Nova Stone" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Key Items/Nova Stone.png"> Inside a small treasure chest right outside the Bamboo Grove. Bring it to Master Koopello.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 6.png"><br />
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"> Towards the left above a tree stump in the Bamboo Grove, the same room with a warp pipe to the Star Port Warposphere.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-4 - Bamboo Grove 1.png"><br />
 
