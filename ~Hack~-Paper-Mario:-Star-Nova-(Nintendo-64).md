@@ -1,11 +1,19 @@
 
-# Chapter 1 #
+# List of collectables #
+A list of all Star Pieces, Overworld Items, ?-Blocks, Partner Upgrade Blocks and optional Side-Quests. Basically everything that is required for the achievement set!  
+All entries with a <img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png"> icon are permanently missable. Note that the snow section's entries are not marked as missable as the entire section is missable, instead only entries that are missable *within* the snow section are marked as missable.
+
+## Chapter 1 ##
+
+### Starchipelago - West ###
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item ThunderBolt> ?-Block behind a tree on the ground right outside the cave Mario woke up in at the start of the adventure. Later accessed through the west exit in Star Port.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 1.png"><br />
 
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item SuperShroom> Hidden ?-Block right above the previous one.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 2.png"><br />
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"> ?-Block near a tree on the left end of the same room outside the cave Mario started the adventure in.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 3.png"><br />
+
+### Star Port ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind the higher-up tree right next to the above one.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-1 - Starchipelago West 4.png"><br />
 
@@ -15,11 +23,15 @@
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Mushroom> Inside the ?-Block next to Mario's Home Box in Starview Field. Can be found when exiting Star Port to the right and immediately going up.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-3 - Starview Field 1.png"><br />
 
+### Starchipelago - South, towards Astral Cave ###
+
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item PowerJump> Hit a red badge block on the path from Star Port towards the Astral Cave.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-4 - Starchipelago South 1.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a tree on the ledge above the red badge block.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-4 - Starchipelago South 2.png"><br />
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item FireFlower> In a ?-Block next to a Star Kid in the room after the one above.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-4 - Starchipelago South 3.png"><br />
+
+### Astral Cave ###
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item HoneySyrup> Inside a ?-Block above a raised platform in the first room of the Astral Cave.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-5 - Astral Cave 1.png"><br />
 
@@ -32,7 +44,9 @@
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind some plants in front of a slope in the same room as the above.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch1-5 - Astral Cave 5.png"><br />
 
 
-# Chapter 2 #
+## Chapter 2 ##
+
+### Memonty Woods - West & South of Lake ###
 
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item StopWatch> Inside a hidden ?-Block behind a big tree near the left in the first room of Memonty Woods.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-1 - Memonty Woods 1.png"><br />
 
@@ -45,11 +59,11 @@
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item LastStand> In a hidden ?-Block above the left fence to the right of the lake. **Note:** There's a second hidden ?-Block to the south of the lake sharing the same item and also the same flag in memory. Hitting one automatically causes the other to be hit too, as such only one of the two has to be hit for the achievement. <br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-2 - Memonty Woods South of Lake 3-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-2 - Memonty Woods South of Lake 3-2.png"><br />
 
 
-## Chompy Backtracking ##
+### Chompy Backtracking ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> On a big yellow star high-up in the right side of the Astral Cave, requires Chompy to reach. *Note: Will be mentioned again next chapter in case you don't want to backtrack just for this.*<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-3 - Chompy Backtracking 1.png"><br />
 
-[end of backtracking]
+### Lakeside Lodge ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a bush next to Lakeside Lodge's entrance in the room with the wooden drawbridge.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-3 - Memonty Woods Wooden Drawbridge 1.png"><br />
 
@@ -59,6 +73,8 @@
 
 <img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Whittle_padRight.png"><img height="25px" title="2 Star Pieces" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece Double.png"> Complete the Whittle's side-quest by burning 3 Manders, to do so simply use a Fire Flower on a Mander enemy which can be fought to the west of Lakeside Lodge. The Whittle lives inside a wooden house in Lakeside Lodge's west half.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-4 - Lakeside Lodge 3.png"><br />
 
+### Memonty Woods - Poison Lake & Footprint Following ###
+
 <img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item PowerSmash> On a small wooden platform towards the left of where Wiggler appears, requires Chompy to reach. In the first poison lake room to the west of Lakeside Lodge.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-5 - Memonty Woods Poison Lake 1.png"><br />
 
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> In the second poison lake room to the west of Lakeside Lodge, on the first bigger platform jump across a couple smaller wooden platforms.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-5 - Memonty Woods Poison Lake 2.png"><br />
@@ -67,9 +83,13 @@
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a small rock in the middle of the first top-down, footprint room.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-6 - Memonty Woods Footprint Following 1.png"><br />
 
+### Memonty Woods - Past the Drawbridge ###
+
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> In the first room past the wooden drawbridge, hit the tree on a ledge.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-7 - Memonty Woods Past the Drawbridge 1.png"><br />
 
 <img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item QuakeHammer> On a small wooden pedestal towards the left of the big river past the drawbridge.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-7 - Memonty Woods Past the Drawbridge 2.png"><br />
+
+### Treetop Tower ###
 
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> Behind the big tree to the right on the first Treetop Tower room with tree-branches.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-8 - Treetop Tower 1.png"><br />
 
@@ -78,7 +98,9 @@
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item MegaRush> Inside a hidden ?-Block atop the previous ?-Block.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch2-8 - Treetop Tower 3.png"><br />
 
 
-# Chapter 3 #
+## Chapter 3 ##
+
+### Star Port Beach & Celestial Night ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> At the Star Port Beach, immediately go right and jump over the hedge to reach a Super Block above the Cuisine Tropicale.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 1-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 1-2.png"><br />
 
@@ -87,6 +109,8 @@
 <img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Jarboo_padRight.png"><img height="25px" title="2 Star Pieces" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece Double.png"> Complete Jarboo's sidequest by defeating 5 Fire Cheeps, which can be fought in the Astral Cave. Jarboo is found standing on the beach.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Beach 3.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a box in the backroom of the Celestial Night. It will only be accessible after a certain point in the story.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-0 - Star Port Celestial Night 1.png"><br />
+
+### Navajelo Canyon ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> In the left corner of the 3rd Navajelo Canyon room after entering it from Star Port.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-1 - Navajelo Canyon 1.png"><br />
 
@@ -98,16 +122,20 @@
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a bigger, wooden pillar towards the left of the big ice-wall (later revealed to be the entrance to the Ol' Train Tracks).<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-1 - Navajelo Canyon 5.png"><br />
 
+### Navajelo Prairie ###
+
 <img height="25px" title="Gold Credit" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Gold Card.png"> Behind a big cactus in the Navajelo Prairie, found next to the graveyard. Won't spawn unless Silver Credit has already been collected.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-2 - Navajelo Prairie 1.png"><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item JellyUltra> Behind the middle bush at the very back of the Navajelo Prairie, found next to the graveyard. **Note:** Only spawns in randomly.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-2 - Navajelo Prairie 2.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind the cactus in the bottom-right of the Navajelo Canyon graveyard.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-3 - Navajelo Canyon Graveyard 1.png"><br />
 
+### Wildernest ###
+
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Inside Sunbrero's house in the east half of Wildernest.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-4 - Wildernest 1.png"><br />
 
 
-## Star Piece Panel Backtracking ##
+### Star Piece Panel Backtracking ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A panel in the center of the cave Mario woke up in at the start of the adventure, go left in Star Port to reach it.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-5 - Panel Backtracking 1.png"><br />
 
@@ -123,7 +151,7 @@
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A panel to the right and slightly down of the fountain in the east half of Wildernest.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-5 - Panel Backtracking 7.png"><br />
 
-[end of backtracking]
+### Navajelo Canyon - North of Wildernest ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> In the first room north of Wildernest; atop a big rock in front of a yellow cactus, can be climbed upon from the right side.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-6 - North of Wildernest 1.png"><br />
 
@@ -132,10 +160,14 @@
 
 ## Chapter 3: Frozen Section ##
 
-<img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable_padLeft.png"> **All items in this section are permanently missable.** With the exception of Star Pieces.
+<img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png"> **Note: All items in this section are permanently missable.** Star Pieces are the only exception.
 **Note:** All Star Pieces in the frozen section that were missed can be bought by the bandit on the very right of Wildernest's east half for 20 coins each after the end of the chapter.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-13 - Frozen Star Pieces 0.png">
 
-<img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> **NOT REQUIRED FOR ACHIEVEMENTS.** In the prison room where Sunbrero is caught, jump to the left of the fallen pillar on the ground to hit an invisible ?-Block with the Star Piece inside.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-7 - Sunbrero Escape 1.png"><br />
+### Sunbrero's Section ###
+
+<img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> **Not required for achievements.** In the prison room where Sunbrero is caught, jump to the left of the fallen pillar on the ground to hit an invisible ?-Block with the Star Piece inside.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-7 - Sunbrero Escape 1.png"><br />
+
+### Frozen Navajelo Canyon ###
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item IcedPotato> Found atop a frozen cactus to the north of frozen Wildernest, can be reached by jumping atop the bigger rocks from the right.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-8 - Frozen Navajelo Canyon 1.png"><br />
 
@@ -149,9 +181,13 @@
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item FireFlower> In a ?-Block above a big, yellow hammer-block. Found in the room with a bridge across a frozen river.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-8 - Frozen Navajelo Canyon 6.png"><br />
 
+### Great Steppe ###
+
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Mystery> Inside a ?-Block on the right half side of the Great Steppe towards the back.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-9 - Great Steppe 1.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> In the back left of the Great Steppe, use a hidden spring in front of a rock to get up on a higher platform, then use Chompy to reach the Star Piece atop another rock.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-9 - Great Steppe 2-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-9 - Great Steppe 2-2.png"><br />
+
+### Shyro's Windmill ###
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item IcedPotato> On a vine in the front right field of Shyro's Windmill.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-10 - Shyros Windmill 1.png"><br />
 
@@ -160,6 +196,8 @@
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a tree towards the left of the lowest slope at Shyro's Windmill.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-10 - Shyros Windmill 3.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> On a vine in the elevated field of Shyro's Windmill.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-10 - Shyros Windmill 4.png"><br />
+
+### Permafrost Palace ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Found on a ledge beneath the entrance to Permafrost Palace. Jump on a frozen cactus to the right of the staircase to reach the ledge.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-11 - Permafrost Palace 1.png"><br />
 
@@ -172,9 +210,11 @@
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> In the tall pillar in the back of the outside area in the top-left rooms of Permafrost Palace. Use Sunbrero to thaw the ice.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-11 - Permafrost Palace 5.png"><br />
 
 
-# Chapter 4 #
+## Chapter 4 ##
 
 <img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Bandit.png"> Complete the sidequest for the bandit standing in front of the Wildernest warp-pipe by finding the lost wallet. The empty wallet can be find behind one of the wooden pillars in the room with the big wooden walkway in Navajelo Canyon.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-12 - Wildernest 2-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch3-12 - Wildernest 2-2.png"><br />
+
+### Sakura Mountains - Pre-Campsite ###
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item MapleSyrup> In front of a tree in the very first Sakura Mountains room reached by getting shot out of the cannon.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-1 - Sakura Mountains Pre-Campsite 1.png"><br />
 
@@ -182,11 +222,15 @@
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A panel in a small grass patch a room before the Sakura Hikers Camp.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-1 - Sakura Mountains Pre-Campsite 3.png"><br />
 
+### Sakura Hikers Camp ###
+
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item MapleSyrup> Found by hitting a tree to the right of the Save-Block in the Sakura Hikers Camp.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-2 - Sakura Hikers Camp 1.png"><br />
 
 <img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Berree Dayzee_padRight.png"><img height="25px" title="2 Star Pieces" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece Double.png"> Complete the side-quest for the Berree Dayzee standing in the front right corner of the Sakura Hikers Camp by giving them a "Special Key". Use Sunbrero to burn some cherry blossom leaf litter near the Berree Dayzee and hit the !-Switch beneath it, then exit the Sakura Hikers Camp towards the back to climb on some rocks to reach a treasure chest with said key in it.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-2 - Sakura Hikers Camp 2-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-2 - Sakura Hikers Camp 2-2.png"><br />
 
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> In the lake part of the Sakura Hikers Camp, the Super Block can be found on the very left hidden by some rocks.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-2 - Sakura Hikers Camp 3.png"><br />
+
+### Sakura Mountains - Post-Campsite ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Under a stone Hammer-Block on the Paw-Ridge platform to the very right of the room after the Sakura Hikers Camp. Requires Ripperino to carry over there.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 1.png"><br />
 
@@ -198,6 +242,8 @@
 
 <img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Koopello_padRight.png"><img height="25px" title="Nova Stone" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Nova Stone.png"> Inside a small treasure chest right outside the Bamboo Grove. Bring it to Master Koopello.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 6.png"><br />
 
+### Bamboo Grove ###
+
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"> Towards the left above a tree stump in the Bamboo Grove, the same room with a warp pipe to the Star Port Warposphere.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-4 - Bamboo Grove 1.png"><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item KoopaLeaf> In a bush on the upper part of the Bamboo Grove behind the tori gate.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-4 - Bamboo Grove 2.png"><br />
@@ -207,7 +253,7 @@
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> Hidden behind the left-most tree in the upper part of the Bamboo Grove.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-4 - Bamboo Grove 4.png"><br />
 
 
-## Ripperino + Ultra Hammer Backtracking ##
+### Ripperino + Ultra Hammer Backtracking ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Atop an Ultra-Hammer-Block in the right side of the Astral Cave.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-5 - Ripperino Ultra Hammer Backtracking 1.png"><br />
 
@@ -217,7 +263,7 @@
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> On the rooftop of the left-most house in Wildernest, use Ripperino to fly over to it from the house next to it.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-5 - Ripperino Ultra Hammer Backtracking 4.png"><br />
 
-[end of backtracking]
+### Arinaka Temple ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A Panel in front of the bridge outside Arinaka Temple.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-6 - Arinaka Temple 1.png"><br />
 
@@ -237,18 +283,26 @@
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item UltraShroom> Next to the Shy Guy in the resting room, found on the left side of Arinaka Temple. Is given as a reward after the 3rd match.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-6 - Arinaka Temple 9.png"><br />
 
+### Arinaka Temple - Attic ###
+
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item KoopaLeaf> <img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable_padLeft.png"> Above the plant in the front right corner of Arinaka Temple's attic. Can't be accessed anymore once the bucket is given to Judgemu.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-6 - Arinaka Temple 10.png"><br />
 
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item KoopaTea> <img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable_padLeft.png"> Above an open book atop the shelf in the right side of Arinaka Temple's attic. Can't be accessed anymore once the bucket is given to Judgemu.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-6 - Arinaka Temple 11.png"><br />
 
-<img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item PowerJump> <img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable_padLeft.png"> **NOT REQUIRED FOR ACHIEVEMENTS.** Above the small platform towards the right of the split waterfall inside the cave beneath Arinaka Temple. Can't be accessed anymore after Koopello is freed.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-7 - Arinaka Temple Cave 1.png"><br />
+### Arinaka Temple - ??? ###
+
+<img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item PowerJump> <img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable_padLeft.png"> **Not required for achievements.** Above the small platform towards the right of the split waterfall inside the cave beneath Arinaka Temple. Can't be accessed anymore after Koopello is freed.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-7 - Arinaka Temple Cave 1.png"><br />
 
 
-# Chapter 6 #
+## Chapter 6 ##
+
+### Myshroomia - Center ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a small rock on a raised platform behind the Save Block in the lake area of Myshroomia. Walk up the slanted mushroom to reach it.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-1 - Myshroomia 1.png"><br />
 
 <img height="25px" title="Hidden ?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block Hidden_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item JumpCharge> In a hidden ?-Block above a raised bump towards the left of the Gloom-Shroom Myshop inside the cave.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-2 - Gloom-Shroom Myshop 1.png"><br />
+
+### Myshroomia - East of Lake ###
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Panel behind the Heart Block next to Lunara's hut.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-3 - Myshroomia East of Lake 1.png"><br />
 
@@ -264,17 +318,23 @@
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Mystery> In the front-left bush of the lower layer, in the first room east of Lunara's hut.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-3 - Myshroomia East of Lake 7.png"><br />
 
+### Myshroomia - Shrunk Down ###
+
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Atop a big rock in the front right of the shrunken down version of Myshroomia, reachable by using the yellow mushroom/spring. Alternatively this can also be gotten later in the first room east of Lunara's hut behind a small rock on the very right.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-4 - Myshroomia Shrunk Down 1-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-4 - Myshroomia Shrunk Down 1-2.png"><br />
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item SleepySheep> <img height="25px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable_padLeft.png"> Above a flat rock on the right side of the poisonous river in the shrunken down version of Myshroomia.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-4 - Myshroomia Shrunk Down 2.png"><br />
 
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item HotShroom> On the ground behind a bush on the left side of the poisonous river.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-4 - Myshroomia Shrunk Down 3.png"><br />
 
+### Myshroomia - West of Lake ###
+
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Badge" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Badge.png"> <item IcePower> Above a small raised platform towards the back of the first room west of the lake.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-5 - Myshroomia West of Lake 1.png"><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Pebble> In a bush to the right of the big gap in the first room west of the lake.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-5 - Myshroomia West of Lake 2.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A panel directly to the right of the previous entry.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-5 - Myshroomia West of Lake 3.png"><br />
+
+### Phanto's Playhouse ###
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item SuperShroom> Atop some playing cards at the entrance of the Phanto Playhouse.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-6 - Phanto Playhouse 1.png"><br />
 
@@ -283,6 +343,8 @@
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind some playing cards in the back right of the first room in the Phanto Playhouse.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-6 - Phanto Playhouse 3.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> A panel next to the Star Guy.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-6 - Phanto Playhouse 4.png"><br />
+
+### Myshroomia - North of Lake ###
 
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> To the left of the warp pipe in Myshroomia, first room north of the lake.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-7 - Myshroomia North of Lake 1.png"><br />
 
@@ -305,6 +367,8 @@
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"> On the ground in the very left of the Mushroom Kingdom room with the various fences throughout.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 1.png"><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Mushroom> Whack the big tree in the middle of the same room of the previous entry.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 2.png"><br />
+
+### Past Myshroomia ###
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item FireFlower> On an alcove reachable by using the spring in the same room as the previous entry.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 3.png"><br />
 
@@ -329,6 +393,6 @@
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block_padRight.png"><img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item RepelGel> Near some steps in the final room of the Mushroom Kingdom.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 13.png"><br />
 
 
-## Ultra Boots Backtracking ##
+### Ultra Boots Backtracking ###
 
 <img height="25px" title="Partner Upgrade Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Partner Block.png"> Use the Ultra Boots to reach the Super Block inside the Ladrones Españoles (bandit's) hideout above the Celestial Night in Star Port.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-9 - Ultra Boots Backtracking 1.png">
