@@ -401,7 +401,7 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 There are an additional 4 recipes which require missable items, only two of those can even be done as there's only a single Ultra Shroom in the game and three possible recipes for it.  
 An additional 2 recipes can be "cheesed" by using the two available Mystery? items in the game, by cooking one you receive a 50/50 chance to either get a mistake or one of 23 possible recipes (at least in the base-game, likely stayed the same). 8 of those recipes would be exclusive to the Mystery? item and are excluded in the achievement. This is also the only possible way to receive functional & legitimate Life Shrooms in the hack, which is likely an oversight and not intended.
 
-All recipes only list the (in my opinion) easiest recipe, most alternatives that work in the base-game also work here: [mariowiki link]  
+All recipes only list the (in my opinion) easiest recipe, most alternatives that work in the base-game also work in this hack. The full list of base-game recipes can be found <a href="https://www.mariowiki.com/List_of_recipes_in_Paper_Mario">on Mariowiki</a>.  
 A Cookbook is required for all 2-item recipes, it can be gotten in Chapter 4 on <a href="#sakura-mountains---post-campsite">the Paw-Ridge</a> after the Sakura Hikers Camp.
 
 ## Permanent Recipes ##
@@ -446,7 +446,7 @@ These are not required for any achievement, but do count towards the 25 recipes 
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ShroomSteak.png">Shroom Steak | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/UltraShroom.png">Ultra Shroom | - |
 
 ## Lucky Star ##
-Is not tracked in-game and as such does not count towards the achievement.
+Is not tracked in-game and as such does not count towards the achievement. The Lucky Star can not be used, not in battle and not outside, and can only gotten rid of by selling it at a store.
 
 | Result | Item #1 | Item #2 |
 |--------|---------|---------|
