@@ -1,4 +1,70 @@
-# List of collectables #
+
+# Table of Contents #
+<table>
+  <tr><td><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1 <a href="#list-of-collectables">List of Collectables</a></td></tr>
+  <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.1 <a href="#chapter-1">Chapter 1</a></summary><br>
+    <table>
+      <tr><td>1.1.1 <a href="#starchipelago---west">Starchipelago - West</a></td></tr>
+      <tr><td>1.1.2 <a href="#star-port">Star Port</a></td></tr>
+      <tr><td>1.1.3 <a href="#starchipelago---south-towards-astral-cave">Starchipelago - South, towards Astral Cave</a></td></tr>
+      <tr><td>1.1.4 <a href="#astral-cave">Astral Cave</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.2 <a href="#chapter-2">Chapter 2</a></summary><br>
+    <table>
+      <tr><td>1.2.1 <a href="#memonty-woods---west--south-of-lake">Memonty Woods - West & South of Lake</a></td></tr>
+      <tr><td>1.2.2 <a href="#chompy-backtracking">Chompy Backtracking</a></td></tr>
+      <tr><td>1.2.3 <a href="#lakeside-lodge">Lakeside Lodge</a></td></tr>
+      <tr><td>1.2.4 <a href="#memonty-woods---poison-lake--footprint-following">Memonty Woods - Poison Lake & Footprint Following</a></td></tr>
+      <tr><td>1.2.5 <a href="#memonty-woods---past-the-drawbridge">Memonty Woods - Past the Drawbridge</a></td></tr>
+      <tr><td>1.2.6 <a href="#treetop-tower">Treetop Tower</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.3 <a href="#chapter-3">Chapter 3</a></summary><br>
+    <table>
+      <tr><td>1.3.1 <a href="#star-port-beach--celestial-night">Star Port Beach & Celestial Night</a></td></tr>
+      <tr><td>1.3.2 <a href="#navajelo-canyon">Navajelo Canyon</a></td></tr>
+      <tr><td>1.3.3 <a href="#navajelo-prairie">Navajelo Prairie</a></td></tr>
+      <tr><td>1.3.4 <a href="#wildernest">Wildernest</a></td></tr>
+      <tr><td>1.3.5 <a href="#star-piece-panel-backtracking">Star Piece Panel Backtracking</a></td></tr>
+      <tr><td>1.3.6 <a href="#navajelo-canyon---north-of-wildernest">Navajelo Canyon - North of Wildernest</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.4 <a href="#chapter-3-frozen-section">Chapter 3: Frozen Section</a></summary><br>
+    <table>
+      <tr><td>1.4.1 <a href="#sunbreros-section">Sunbrero's Section</a></td></tr>
+      <tr><td>1.4.2 <a href="#frozen-navajelo-canyon">Frozen Navajelo Canyon</a></td></tr>
+      <tr><td>1.4.3 <a href="#great-steppe">Great Steppe</a></td></tr>
+      <tr><td>1.4.4 <a href="#shyros-windmill">Shyro's Windmill</a></td></tr>
+      <tr><td>1.4.5 <a href="#permafrost-palace">Permafrost Palace</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.5 <a href="#chapter-4">Chapter 4</a></summary><br>
+    <table>
+      <tr><td>1.5.1 <a href="#sakura-mountains---pre-campsite">Sakura Mountains - Pre-Campsite</a></td></tr>
+      <tr><td>1.5.2 <a href="#sakura-hikers-camp">Sakura Hikers Camp</a></td></tr>
+      <tr><td>1.5.3 <a href="#sakura-mountains---post-campsite">Sakura Mountains - Post-Campsite</a></td></tr>
+      <tr><td>1.5.4 <a href="#bamboo-grove">Bamboo Grove</a></td></tr>
+      <tr><td>1.5.5 <a href="#ripperino--ultra-hammer-backtracking">Ripperino + Ultra Hammer Backtracking</a></td></tr>
+      <tr><td>1.5.6 <a href="#arinaka-temple">Arinaka Temple</a></td></tr>
+      <tr><td>1.5.7 <a href="#arinaka-temple---attic">Arinaka Temple - Attic</a></td></tr>
+      <tr><td>1.5.8 <a href="#arinaka-temple---">Arinaka Temple - ???</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1.6 <a href="#chapter-6">Chapter 6</a></summary><br>
+    <table>
+      <tr><td>1.6.1 <a href="#myshroomia---center">Myshroomia - Center</a></td></tr>
+      <tr><td>1.6.1 <a href="#myshroomia---east-of-lake">Myshroomia - East of Lake</a></td></tr>
+      <tr><td>1.6.1 <a href="#myshroomia---shrunk-down">Myshroomia - Shrunk Down</a></td></tr>
+      <tr><td>1.6.1 <a href="#phantos-playhouse">Phanto's Playhouse</a></td></tr>
+      <tr><td>1.6.1 <a href="#myshroomia---north-of-lake">Myshroomia - North of Lake</a></td></tr>
+      <tr><td>1.6.1 <a href="#past-myshroomia">Past Myshroomia</a></td></tr>
+      <tr><td>1.6.1 <a href="#ultra-boots-backtracking">Ultra Boots Backtracking</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><details><summary>2 <a href="#list-of-recipes">List of Recipes</a></summary><br>
+    <table>
+      <tr><td>2.1 <a href="#permanent-recipes">Permanent Recipes</a></td></tr>
+      <tr><td>2.2 <a href="#missable-recipes">Missable Recipes</a></td></tr>
+      <tr><td>2.3 <a href="#lucky-star">Lucky Star</a></td></tr>
+    </table></details></td></tr>
+</table>
+
+# List of Collectables #
 A list of all Star Pieces, Overworld Items, ?-Blocks, Partner Upgrade Blocks and optional Side-Quests. Basically everything that is required for the achievement set!  
 All entries with a <img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png"> icon are permanently missable. Note that the snow section's entries are not marked as missable as the entire section is missable, instead only entries that are missable *within* the snow section are marked as missable.
 
@@ -363,11 +429,11 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Mushroom> In the bush to the right of the spring in the second room north of the lake.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-7 - Myshroomia North of Lake 9.png"><br />
 
+### Past Myshroomia ###
+
 <img height="25px" title="?-Block" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Block.png"> On the ground in the very left of the Mushroom Kingdom room with the various fences throughout.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 1.png"><br />
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item Mushroom> Whack the big tree in the middle of the same room of the previous entry.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 2.png"><br />
-
-### Past Myshroomia ###
 
 <img height="25px" title="Item" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Item.png"> <item FireFlower> On an alcove reachable by using the spring in the same room as the previous entry.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch6-8 - Mushroom Kingdom 3.png"><br />
 
