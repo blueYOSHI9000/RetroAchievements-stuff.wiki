@@ -1,4 +1,3 @@
-
 # List of collectables #
 A list of all Star Pieces, Overworld Items, ?-Blocks, Partner Upgrade Blocks and optional Side-Quests. Basically everything that is required for the achievement set!  
 All entries with a <img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png"> icon are permanently missable. Note that the snow section's entries are not marked as missable as the entire section is missable, instead only entries that are missable *within* the snow section are marked as missable.
@@ -234,7 +233,7 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Under a stone Hammer-Block on the Paw-Ridge platform to the very right of the room after the Sakura Hikers Camp. Requires Ripperino to carry over there.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 1.png"><br />
 
-<img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Berree Dayzee_padRight.png"><img height="25px" title="2 Star Pieces" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece Double.png"> <item Porridge> <item Cookbook> On the same Paw-Ridge platform as the previous entry. Complete the side-quest for the Berree Dayzee standing there by finding a Watering Can that fell down (found in Memonty Woods next to the Treetop Tower).<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 2-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 2-2.png"><br />
+<span id="Cookbook"></span><img height="25px" title="Side-quest" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/NPC Berree Dayzee_padRight.png"><img height="25px" title="2 Star Pieces" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece Double.png"> <item Porridge> <item Cookbook> On the same Paw-Ridge platform as the previous entry. Complete the side-quest for the Berree Dayzee standing there by finding a Watering Can that fell down (found in Memonty Woods next to the Treetop Tower).<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 2-1.png"><br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 2-2.png"><br />
 
 <img height="25px" title="Star Piece" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Star Piece.png"> Behind a rock on the left side next to the slide that leads to Arinaka Temple.<br /><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-3 - Sakura Mountains Post-Campsite 5.png"><br />
 
@@ -402,7 +401,10 @@ All entries with a <img height="17px" title="Missable" src="https://rastuff.yosh
 There are an additional 4 recipes which require missable items, only two of those can even be done as there's only a single Ultra Shroom in the game and three possible recipes for it.  
 An additional 2 recipes can be "cheesed" by using the two available Mystery? items in the game, by cooking one you receive a 50/50 chance to either get a mistake or one of 23 possible recipes (at least in the base-game, likely stayed the same). 8 of those recipes would be exclusive to the Mystery? item and are excluded in the achievement. This is also the only possible way to receive functional & legitimate Life Shrooms in the hack, which is likely an oversight and not intended.
 
-All recipes only list the (in my opinion) easiest recipe, most alternatives that work in the base-game also work here: [mariowiki link]
+All recipes only list the (in my opinion) easiest recipe, most alternatives that work in the base-game also work here: [mariowiki link]  
+A Cookbook is required for all 2-item recipes, it can be gotten in Chapter 4 on <a href="#sakura-mountains---post-campsite">the Paw-Ridge</a> after the Sakura Hikers Camp.
+
+## Permanent Recipes ##
 
 | Result | Item #1 | Item #2 |
 |--------|---------|---------|
@@ -431,5 +433,21 @@ All recipes only list the (in my opinion) easiest recipe, most alternatives that
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/TastyTonic.png">Tasty Tonic | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Apple.png">Apple | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/HoneySyrup.png">Honey Syrup |
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/VoltShroom.png">Volt Shroom | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png">Mushroom | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Galoomnut.png">Galoomnut |
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/YummyMeal.png">Yummy Meal | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/HotShroom.png">Hot Shroom | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/PotatoSalad.png">PotatoSalad |
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake | ??? | ??? |
 
-Mistake
+## Missable Recipes ##
+These are not required for any achievement, but do count towards the 25 recipes if done.
+
+| Result | Item #1 | Item #2 |
+|--------|---------|---------|
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/HoneyUltra.png">Honey Ultra | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/UltraShroom.png">Ultra Shroom | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/HoneySyrup.png">Honey Syrup |
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/KoopaTea.png">Koopa Tea | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/KoopaLeaf.png">Koopa Leaf | - |
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleUltra.png">Maple Ultra | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/UltraShroom.png">Ultra Shroom | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleSyrup.png">Maple Syrup |
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ShroomSteak.png">Shroom Steak | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/UltraShroom.png">Ultra Shroom | - |
+
+## Lucky Star ##
+Is not tracked in-game and as such does not count towards the achievement.
+
+| Result | Item #1 | Item #2 |
+|--------|---------|---------|
+| <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/LuckyStar.png">LuckyStar | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake | - |
