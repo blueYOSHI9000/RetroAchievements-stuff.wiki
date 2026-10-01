@@ -68,7 +68,7 @@
 A list of all Star Pieces, Overworld Items, ?-Blocks, Partner Upgrade Blocks and optional Side-Quests. Basically everything that is required for the achievement set!  
 All entries with a <img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png"> icon are permanently missable. Note that the snow section's entries are not marked as missable as the entire section is missable, instead only entries that are missable *within* the snow section are marked as missable.
 
-### Chapter 1 ###<a href=""> </a>
+### Chapter 1 ###
 
 #### Starchipelago - West ####
 
