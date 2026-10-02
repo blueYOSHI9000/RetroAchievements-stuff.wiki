@@ -521,11 +521,3 @@ Is not tracked in-game and as such does not count towards the achievement. The L
 | Result | Item #1 | Item #2 |
 |--------|---------|---------|
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/LuckyStar.png">LuckyStar | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake | - |
-
-
-## List of Renewable Items ##
-
-### Shops ###
-
-#### Star Port ####
-- <img src="https://https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 20 - Super Shroom
