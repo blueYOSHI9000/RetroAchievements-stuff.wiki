@@ -1,5 +1,8 @@
 <img src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide%20Title.png">
 
+## Introduction ##
+This is a guide that is purely focused on collectables & items. It will not help with any other achievements. Anyone that is interested in changing this into a full, proper guide is free to do so!
+
 ## Table of Contents ##
 <table>
   <tr><td><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">1 <a href="#list-of-collectables">List of Collectables</a></td></tr>
