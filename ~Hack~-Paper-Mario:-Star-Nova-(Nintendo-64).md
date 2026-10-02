@@ -1,3 +1,4 @@
+<img src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide%20Title.png">
 
 ## Table of Contents ##
 <table>
