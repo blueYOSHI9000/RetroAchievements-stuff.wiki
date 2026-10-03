@@ -66,6 +66,14 @@ This is a guide that is purely focused on collectables & items. It will not help
       <tr><td>2.2 <a href="#missable-recipes">Missable Recipes</a></td></tr>
       <tr><td>2.3 <a href="#lucky-star">Lucky Star</a></td></tr>
     </table></details></td></tr>
+  <tr><td><details><summary>3 <a href="#list-of-renewable-items">List of Renewable Items</a></summary><br>
+    <table>
+      <tr><td>3.1 <a href="#shops">Shops</a></td></tr>
+      <tr><td>3.2 <a href="#overworld">Overworld</a></td></tr>
+      <tr><td>3.3 <a href="#enemy-drops">Enemy Drops</a></td></tr>
+      <tr><td>3.4 <a href="#chompys-lucky-dig">Chompy's Lucky Dig</a></td></tr>
+    </table></details></td></tr>
+  <tr><td><img width="15px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64%20-%20PM%20-%20Star%20Nova/Guide/Guide%20Icons/_pad.png">4 <a href="#list-of-limited-quantity-items">List of Limited Quantity Items</a></td></tr>
 </table>
 
 ## List of Collectables ##
@@ -521,3 +529,82 @@ Is not tracked in-game and as such does not count towards the achievement. The L
 | Result | Item #1 | Item #2 |
 |--------|---------|---------|
 | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/LuckyStar.png">LuckyStar | <img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mistake.png">Mistake | - |
+
+## List of Renewable Items ##
+
+### Shops ###
+
+#### Star Port ####
+|Price|Item|
+|-|-|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 5|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png">Mushroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 15|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperShroom.png">Super Shroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 5|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperSoda.png">Super Soda|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 10|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/FireFlower.png">Fire Flower|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 15|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleSyrup.png">Maple Syrup|
+
+#### Lakeside Lodge ####
+|Price|Item|
+|-|-|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 14|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperShroom.png">Super Shroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 5|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Galoomnut.png">Galoomnut|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 4|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/TastyTonic.png">Tasty Tonic|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 10|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/FireFlower.png">Fire Flower|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 13|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleSyrup.png">Maple Syrup|
+
+#### Bandit's Shop near Wildernest ####
+|Price|Item|
+|-|-|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 10|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperShroom.png">Super Shroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 10|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/HoneySyrup.png">Honey Syrup|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 12|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleSyrup.png">Maple Syrup|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 15|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/FireFlower.png">Fire Flower|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 18|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Snowman.png">Snowman Doll|
+
+#### Arinaka Temple ####
+|Price|Item|
+|-|-|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 4|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png">Mushroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 11|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SuperShroom.png">Super Shroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 13|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleSyrup.png">Maple Syrup|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 15|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/CakeMix.png">Cake Mix|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 18|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ThunderBolt.png">Thunder Bolt|
+
+#### Gloom-Shroom Myshop ####
+|Price|Item|
+|-|-|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 32|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/StoneCap.png">Stone Cap|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 18|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/MapleShroom.png">Maple Shroom|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 10|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/FireFlower.png">Fire Flower|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 18|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ShroomCake.png">Shroom Cake|
+|<img title="Price" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/Coin_padTop.png" height="20px"> 50|<img width="25px" aria-hidden="true" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ShroomSteak.png">Shroom Steak|
+
+### Overworld ###
+<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/IcedPotato.png" height="25px">Iced Potato: In a tree to the right of the spring in the upper part of the Bamboo Grove.<br /><a rel="noopener" href="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Ch4-4 - Bamboo Grove 3.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/_lowres/Ch4-4 - Bamboo Grove 3.png"></a><br />
+
+### Enemy Drops ###
+This will only lists items not available in an easier way.
+
+- <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Apple.png" height="25px">Apple: Dropped in Memonty Woods by Galoombas <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Enemies/Galoomba.png" width="20px">
+- <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Apple.png" height="25px">Apple: Dropped on Sakura Mountains by Cherree Dayzees <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Enemies/Cherree Dayzee.png" width="20px">
+- <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Pebble.png" height="25px">Pebble: Dropped in Myshroomia by Sigh Bones <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Enemies/Sigh Bones.png" width="20px">
+
+### Chompy's Lucky Dig ###
+These are items dropped by the "Lucky Dig" move by Chompy which can be used in battle. Percentages have been calculated out of a 100 tries and rounded to the nearest likely number ~~*(scientific, I know)*~~.
+
+- ~40% <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mushroom.png" height="25px">Mushroom
+- ~30% <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Pebble.png" height="25px">Pebble
+- ~10% <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/HoneySyrup.png" height="25px">Honey Syrup
+- ~10% <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/FireFlower.png" height="25px">Fire Flower
+- ~10% <img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/ThunderBolt.png" height="25px">Thunder Bolt
+
+## List of Limited Quantity Items ##
+- 1x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/UltraShroom.png" height="25px">Ultra Shroom (<a href="#arinaka-temple">Arinaka Temple</a>)
+- 3x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/KoopaLeaf.png" height="25px">Koopa Leaf (<a href="#bamboo-grove">Bamboo Grove</a>, <a href="#arinaka-temple">Arinaka Temple</a>, <a href="#arinaka-temple---attic">Arinaka Temple - Attic</a><img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png">)
+- 1x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/StopWatch.png" height="25px">Stop Watch (<a href="#memonty-woods---west--south-of-lake">Memonty Woods - West & South of Lake</a>)
+- 1x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/DizzyDial.png" height="25px">Dizzy Dial (<a href="#sakura-mountains---post-campsite">Sakura Mountains - Post-Campsite</a>)
+- 2x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/Mystery.png" height="25px">Mystery? (<a href="#frozen-navajelo-canyon">Frozen Navajelo Canyon</a>, <a href="#myshroomia---east-of-lake">Myshroomia - East of Lake</a>)
+- 1x<img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png"><img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/SleepySheep.png" height="25px">Sleepy Sheep (<a href="#myshroomia---shrunk-down">Myshroomia - Shrunk Down</a>)
+- 2x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/RepelGel.png" height="25px">Repel Gel (<a href="#navajelo-canyon">Navajelo Canyon</a>, 2x <a href="#past-myshroomia">Past Myshroomia</a>)
+- 1x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/KoopaTea.png" height="25px">Koopa Tea (<a href="#arinaka-temple---attic">Arinaka Temple - Attic</a><img height="17px" title="Missable" src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Guide Icons/missable.png">, can also be cooked up to three times)
+- 1x<img src="https://rastuff.yoshmin.com/N64 - PM - Star Nova/Guide/Items_padTop/JellyUltra.png" height="25px">Jelly Ultra (<a href="#navajelo-prairie">Navajelo Prairie</a>)
